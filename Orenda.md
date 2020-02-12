@@ -23,6 +23,8 @@ git clone -b assignment_1 https://github.com/airavata-courses/Orenda.git
  
 # Setting up kafka
 ```
+Before setting up kafka, make sure you have docker running and none of the containers are using ports 9092,2181.
+You can view running containers by using 'docker ps -a' command and stop the container by using 'docker stop <conatiner id>' command.
 start docker, open cmd/terminal in kafka directory of Orenda project and run the command given below:
 ->   docker-compose up
 This should start kafka/zookeeper and create the required topics
