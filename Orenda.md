@@ -1,120 +1,102 @@
 Welcome to the Orenda wiki!
 
-## Getting Started
+# Getting Started
 
 This document is a step-by-step guide to have the system up and running on your machines.
 
-### Clone the project
+### Clone the project from assignment_1 branch
 ```
-git clone https://github.com/airavata-courses/Orenda.git
+git clone -b assignment_1 https://github.com/airavata-courses/Orenda.git
 ```
+
+### Pre-requisites
+```
+1. NodeJS
+2. Docker
+3. Kafka
+4. Spring Boot
+5. Maven
+6. Python
+ ```
+# Setting up kafka
+```
+start docker, open cmd/terminal in kafka directory of Orenda project and run the command given below:
+->   docker-compose up
+This should start kafka/zookeeper and create the required topics
+```
+
+
 # Setting up each micro-service
 
 ## 1. User Management
 
-### To access the User Management Directory
-```
-cd userManagement
-```
-
-### Pre-requisites
-```
-1. NodeJS
-2. MongoDB
-```
-### Refer the following websites for installing the pre-requisites
-```
-1. NodeJS:- https://nodejs.org/en/download/
-
-2. MongoDB:- https://www.mongodb.com/download-center/community
-```
-
 ### Execute the service
-
+```
+ 1. open cmd/terminal in userManagement directory
+ 2. run 'npm install' command to install required packages
+ 3. run 'nodemon server.js' command to start the service
+```
 
 ## 2. Data Retrieval
 
-### To access the Data Retrieval Directory
-```
-cd userManagement
-```
-
-### Pre-requisites
-```
-1. NodeJS
-2. MongoDB
-```
-### Refer the following websites for installing the pre-requisites:
-```
-
-```
-
 ### Execute the service
-
+```
+ 1. open cmd/terminal in dataRetrieval directory
+ 2. run 'source venv/bin/activate' command to switch to virtual environment
+ 3. run 'pip install -r requirements.txt' command to install required packages
+ 4. run 'python3 app.py' command to start the service
+```
 
 ## 3. Data Modelling
 
-### To access the Data Modelling Directory
-```
-cd userManagement
-```
-
-### Pre-requisites
-```
-1. NodeJS
-2. MongoDB
-```
-### Refer the following websites for installing the pre-requisites
-```
-
-```
-
 ### Execute the service
-
+```
+ 1. open cmd/terminal in dataModelling directory
+ 2. run 'source venv/bin/activate' command to switch to virtual environment
+ 3. run 'pip install -r requirements.txt' command to install required packages
+ 4. run 'python3 app.py' command to start the service
+```
 
 ## 4. Data Analysis
 
-### To access the Data Analysis Directory
-```
-cd userManagement
-```
-
-### Pre-requisites
-```
-1. NodeJS
-2. MongoDB
-```
-### Refer the following websites for installing the pre-requisites
-```
-
-```
-
 ### Execute the service
-
+```
+ 1. open cmd/terminal in sessionManagement directory
+ 2. run mvn clean && mvn spring-boot:run command to start the service
+```
 
 ## 5. Session Management
 
-### To access the Session Management Directory
-```
-cd userManagement
-```
-
-### Pre-requisites
-```
-1. NodeJS
-2. MongoDB
-```
-### Refer the following websites for installing the pre-requisites
-```
-
-```
 ### Execute the service
+```
+ 1. open cmd/terminal in sessionManagement directory
+ 2. run 'npm install' command to install required packages
+ 3. run 'nodemon server.js' command to start the service
+```
 
-## User Interface
+## 6. API
 
 ### Execute the service
+```
+ 1. open cmd/terminal in APIgateway directory
+ 2. run 'npm install' command to install required packages
+ 3. run 'nodemon server.js' command to start the service
+```
 
-## API
+
+## 7.User Interface
 
 ### Execute the service
+```
+ 1. open cmd/terminal in frontend directory
+ 2. run 'npm install' command to install required packages
+ 3. run 'npm start' command to start the service
+```
 
+***
+## Accessing the service after the setup is done
+ * Now you can go to localhost:4000 to access the services from the User Interface
+ * You can create an account by clicking sign up link and providing the necessary details
+ * You can login with your credentials
+ * You can submit a task by selecting a date and provided radar stations on the 'submit task' tab
+ * After your task is submitted, your results and pasts sessions on 'sessions' tab
