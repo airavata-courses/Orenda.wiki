@@ -100,4 +100,4 @@ This should start kafka/zookeeper and create the required topics
  * You can login with your credentials
  * You can submit a task by selecting a date and provided radar stations on the 'submit task' tab
  * After your task is submitted, your results and pasts sessions on 'sessions' tab
- * Feel free to create issues [here](https://github.com/airavata-courses/Orenda/issues/new) related to errors and fixes
+ * Feel free to create issues [here](https://github.com/airavata-courses/Orenda/issues/new) related to errors and fixes with appropriate labels and brief description 
