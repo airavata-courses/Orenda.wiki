@@ -65,7 +65,7 @@ This should start kafka/zookeeper and create the required topics
 
 ### Execute the service
 ```
- 1. open cmd/terminal in sessionManagement directory
+ 1. open cmd/terminal in dataAnalysis directory
  2. run mvn clean && mvn spring-boot:run command to start the service
 ```
 
