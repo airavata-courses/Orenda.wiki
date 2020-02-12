@@ -37,6 +37,8 @@ This should start kafka/zookeeper and create the required topics
 
 ### Execute the service
 ```
+Note: make sure nothing is running on localhost port 5009 on your system
+
  1. open cmd/terminal in userManagement directory
  2. run 'npm install' command to install required packages
  3. run 'node server.js' command to start the service
@@ -57,6 +59,7 @@ This should start kafka/zookeeper and create the required topics
 ## 3. Data Modelling
 
 ### Execute the service
+Note: make sure nothing is running on 127.0.0.0:8080 on your system
 ```
  1. open cmd/terminal in dataModelling directory
  2. Mac: run 'source venv/bin/activate' command to switch to virtual environment
@@ -78,6 +81,7 @@ This should start kafka/zookeeper and create the required topics
 
 ### Execute the service
 ```
+Note: make sure nothing is running on localhost port 8000 on your system
  1. open cmd/terminal in sessionManagement directory
  2. run 'npm install' command to install required packages
  3. run 'node server.js' command to start the service
@@ -87,6 +91,7 @@ This should start kafka/zookeeper and create the required topics
 
 ### Execute the service
 ```
+Note: make sure nothing is running on localhost port 5000 on your system
  1. open cmd/terminal in APIgateway directory
  2. run 'npm install' command to install required packages
  3. run 'node server.js' command to start the service
