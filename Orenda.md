@@ -9,15 +9,16 @@ This document is a step-by-step guide to have the system up and running on your 
 git clone -b assignment_1 https://github.com/airavata-courses/Orenda.git
 ```
 
-### Pre-requisites
-```
-1. NodeJS
-2. Docker
-3. Kafka
-4. Spring Boot
-5. Maven
-6. Python
- ```
+### Pre-requisites (You can easily find the installation instructions at the provided link)
+
+1. [NodeJS](https://nodejs.org/en/download/)
+2. [Docker](https://www.docker.com/products/docker-desktop)
+3. [Python](https://www.python.org/downloads/)
+4. [Java](https://java.com/en/download/manual.jsp)
+5. [Spring Boot](https://spring.io/tools3/sts/all)
+6. [Maven](https://maven.apache.org/download.cgi)
+
+ 
 # Setting up kafka
 ```
 start docker, open cmd/terminal in kafka directory of Orenda project and run the command given below:
