@@ -13,7 +13,8 @@ git clone -b assignment_1 https://github.com/airavata-courses/Orenda.git
 
 1. [NodeJS](https://nodejs.org/en/download/)
 2. [Docker](https://www.docker.com/products/docker-desktop)
-If your Mac or Windows system does not meet the requirements of Docker Desktop, download the latest release of Docker Toolbox- [Docker Toolbox](https://github.com/docker/toolbox/releases)
+(If your Mac or Windows system does not meet the requirements of Docker Desktop, download the latest release of Docker Toolbox: 
+[Docker Toolbox](https://github.com/docker/toolbox/releases))
 3. [Python](https://www.python.org/downloads/)
 4. [Java](https://java.com/en/download/manual.jsp)
 5. [Spring Boot](https://spring.io/tools3/sts/all)
