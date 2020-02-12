@@ -44,8 +44,9 @@ This should start kafka/zookeeper and create the required topics
 
 ### Execute the service
 ```
- 1. open cmd/terminal in dataRetrieval directory
- 2. run 'source venv/bin/activate' command to switch to virtual environment
+ 1. open Windows PowerShell/terminal in dataRetrieval directory
+ 2. Mac: run 'source venv/bin/activate' command to switch to virtual environment
+    Windows: run 'venv\bin\activate' command to switch to virtual environment
  3. run 'pip install -r requirements.txt' command to install required packages
  4. run 'python3 app.py' command to start the service
 ```
