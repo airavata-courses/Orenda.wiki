@@ -61,7 +61,7 @@ Note: make sure nothing is running on localhost port 5009 on your system
 ### Execute the service
 ```
 Note: make sure nothing is running on 127.0.0.0:8080 on your system
- 1. open cmd/terminal in dataModelling directory
+ 1. open PowerShell/terminal in dataModelling directory
  2. Mac: run 'source venv/bin/activate' command to switch to virtual environment
     Windows: run 'venv\bin\activate' command to switch to virtual environment
  3. python3 -m pip install --user --upgrade pip
