@@ -10,6 +10,7 @@ git clone -b assignment_1 https://github.com/airavata-courses/Orenda.git
 ```
 
 ### Pre-requisites (You can easily find the installation instructions at the provided link)
+[After all installations, please add the appropriate folder to the path variable of your system as per requirements. You can find the instructions for the same in the links provided below.]
 
 1. [NodeJS](https://nodejs.org/en/download/)
 2. [Docker](https://www.docker.com/products/docker-desktop)
