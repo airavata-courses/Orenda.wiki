@@ -24,7 +24,7 @@ git clone -b assignment_1 https://github.com/airavata-courses/Orenda.git
 # Setting up kafka
 ```
 Before setting up kafka, make sure you have docker running and none of the containers are using ports 9092,2181.
-You can view running containers by using 'docker ps -a' command and stop the container by using 'docker stop <conatiner id>' command.
+You can view running containers by using 'docker ps -a' command and stop the container by using 'docker stop <container id>' command.
 start docker, open cmd/terminal in kafka directory of Orenda project and run the command given below:
 ->   docker-compose up
 This should start kafka/zookeeper and create the required topics
@@ -39,7 +39,7 @@ This should start kafka/zookeeper and create the required topics
 ```
  1. open cmd/terminal in userManagement directory
  2. run 'npm install' command to install required packages
- 3. run 'nodemon server.js' command to start the service
+ 3. run 'node server.js' command to start the service
 ```
 
 ## 2. Data Retrieval
@@ -58,7 +58,8 @@ This should start kafka/zookeeper and create the required topics
 ### Execute the service
 ```
  1. open cmd/terminal in dataModelling directory
- 2. run 'source venv/bin/activate' command to switch to virtual environment
+ 2. Mac: run 'source venv/bin/activate' command to switch to virtual environment
+    Windows: run 'venv\bin\activate' command to switch to virtual environment
  3. run 'pip install -r requirements.txt' command to install required packages
  4. run 'python3 app.py' command to start the service
 ```
@@ -77,7 +78,7 @@ This should start kafka/zookeeper and create the required topics
 ```
  1. open cmd/terminal in sessionManagement directory
  2. run 'npm install' command to install required packages
- 3. run 'nodemon server.js' command to start the service
+ 3. run 'node server.js' command to start the service
 ```
 
 ## 6. API
@@ -86,7 +87,7 @@ This should start kafka/zookeeper and create the required topics
 ```
  1. open cmd/terminal in APIgateway directory
  2. run 'npm install' command to install required packages
- 3. run 'nodemon server.js' command to start the service
+ 3. run 'node server.js' command to start the service
 ```
 
 
