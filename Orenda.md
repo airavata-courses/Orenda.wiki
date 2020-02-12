@@ -49,8 +49,9 @@ This should start kafka/zookeeper and create the required topics
  1. open Windows PowerShell/terminal in dataRetrieval directory
  2. Mac: run 'source venv/bin/activate' command to switch to virtual environment
     Windows: run 'venv\bin\activate' command to switch to virtual environment
- 3. run 'pip install -r requirements.txt' command to install required packages
- 4. run 'python3 app.py' command to start the service
+ 3. python3 -m pip install --user --upgrade pip
+ 4. run 'pip install -r requirements.txt' command to install required packages
+ 5. run 'python3 app.py' command to start the service
 ```
 
 ## 3. Data Modelling
@@ -60,8 +61,9 @@ This should start kafka/zookeeper and create the required topics
  1. open cmd/terminal in dataModelling directory
  2. Mac: run 'source venv/bin/activate' command to switch to virtual environment
     Windows: run 'venv\bin\activate' command to switch to virtual environment
- 3. run 'pip install -r requirements.txt' command to install required packages
- 4. run 'python3 app.py' command to start the service
+ 3. python3 -m pip install --user --upgrade pip
+ 4. run 'pip install -r requirements.txt' command to install required packages
+ 5. run 'python3 app.py' command to start the service
 ```
 
 ## 4. Data Analysis
@@ -95,6 +97,7 @@ This should start kafka/zookeeper and create the required topics
 
 ### Execute the service
 ```
+Note: make sure nothing is running on localhost port 4000 on your system
  1. open cmd/terminal in frontend directory
  2. run 'npm install' command to install required packages
  3. run 'npm start' command to start the service
