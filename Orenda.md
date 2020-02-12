@@ -29,6 +29,7 @@ You can view running containers by using 'docker ps -a' command and stop the con
 start docker, open cmd/terminal in kafka directory of Orenda project and run the command given below:
 ->   docker-compose up
 This should start kafka/zookeeper and create the required topics
+
 ```
 
 
