@@ -107,7 +107,8 @@ Note: make sure nothing is running on localhost port 5000 on your system
 Note: make sure nothing is running on localhost port 4000 on your system
  1. open cmd/terminal in frontend directory
  2. run 'npm install' command to install required packages
- 3. run 'npm start' command to start the service
+ 3. run 'npm audit fix' command to fix vulnerabilities
+ 4. run 'npm start' command to start the service
 ```
 
 ***
