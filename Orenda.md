@@ -58,6 +58,12 @@ Note: make sure nothing is running on localhost port 5009 on your system
  5. run 'python3 app.py' command to start the service
 ```
 
+```
+Note: If you come across an error that says "Cannot uninstall docutils", 
+run 'pip install --ignore-installed docutils'
+```
+
+
 ## 3. Data Modelling
 
 ### Execute the service
