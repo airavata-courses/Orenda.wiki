@@ -7,6 +7,10 @@
 * Database: MongoDB
 * Streaming: Kafka
 
+# The Architecture
+
+![](https://github.com/airavata-courses/Orenda/blob/develop/Architecture.jpg)
+
 # User Experience
 
 1. User must be able to register and log into the system
