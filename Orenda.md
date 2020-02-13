@@ -4,9 +4,9 @@ Welcome to the Orenda wiki!
 
 This document is a step-by-step guide to have the system up and running on your machines.
 
-### Clone the project from assignment_1 branch
+### Clone the project from Assignment_1 branch
 ```
-git clone -b assignment_1 https://github.com/airavata-courses/Orenda.git
+git clone -b Assignment_1 https://github.com/airavata-courses/Orenda.git
 ```
 
 ### Pre-requisites (You can easily find the installation instructions at the provided link)
