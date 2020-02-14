@@ -18,3 +18,7 @@
 3. User must be able to view all of his/her previous session activities (all MM/DD/YYY and the regions that were selected  and the plots that were received)
 
 #### To start with setting up the project go to [Orenda Page](https://github.com/airavata-courses/Orenda/wiki/Orenda)
+
+# Project Milestiones
+
+ [Project Milestone 1](https://github.com/airavata-courses/Orenda/wiki/Orenda)
