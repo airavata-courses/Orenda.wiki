@@ -53,9 +53,9 @@ Note: make sure nothing is running on localhost port 5009 on your system
  1. open Windows PowerShell/terminal in dataRetrieval directory
  2. Mac: run 'source venv/bin/activate' command to switch to virtual environment
     Windows: run 'venv\bin\activate' command to switch to virtual environment
- 3. python3 -m pip install --user --upgrade pip
+ 3. python -m pip install --user --upgrade pip
  4. run 'pip install -r requirements.txt' command to install required packages
- 5. run 'python3 app.py' command to start the service
+ 5. run 'python app.py' command to start the service
 ```
 
 ```
@@ -72,9 +72,9 @@ Note: make sure nothing is running on 127.0.0.0:8080 on your system
  1. open PowerShell/terminal in dataModelling directory
  2. Mac: run 'source venv/bin/activate' command to switch to virtual environment
     Windows: run 'venv\bin\activate' command to switch to virtual environment
- 3. python3 -m pip install --user --upgrade pip
- 4. run 'pip install -r requirements.txt' command to install required packages
- 5. run 'python3 app.py' command to start the service
+ 3. python -m pip install --user --upgrade pip
+ 4. run 'pip install --user -r requirements.txt' command to install required packages
+ 5. run 'python app.py' command to start the service
 ```
 
 ## 4. Data Analysis
