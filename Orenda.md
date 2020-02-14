@@ -10,7 +10,7 @@ git clone -b Assignment_1 https://github.com/airavata-courses/Orenda.git
 ```
 
 ### Pre-requisites (You can easily find the installation instructions at the provided link)
-[After all installations, please add the appropriate folder to the path variable of your system as per requirements. You can find the instructions for the same in the links provided below.]
+**[After all installations, please add the appropriate folder to the path variable of your system as per requirements. You can find the instructions for the same in the links provided below.]**
 
 1. [NodeJS](https://nodejs.org/en/download/)
 2. [Docker](https://www.docker.com/products/docker-desktop)
@@ -50,9 +50,8 @@ Note: make sure nothing is running on localhost port 5009 on your system
 
 ### Execute the service
 ```
- 1. open Windows PowerShell/terminal in dataRetrieval directory
- 2. Mac: run 'source venv/bin/activate' command to switch to virtual environment
-    Windows: run 'venv\bin\activate' command to switch to virtual environment
+ 1. open Windows Git Bash (Windows)/terminal in dataRetrieval directory
+ 2. run 'source venv/bin/activate' command to switch to virtual environment
  3. python -m pip install --user --upgrade pip
  4. run 'pip install -r requirements.txt' command to install required packages
  5. run 'python app.py' command to start the service
@@ -69,9 +68,8 @@ run 'pip install --ignore-installed docutils'
 ### Execute the service
 ```
 Note: make sure nothing is running on 127.0.0.0:8080 on your system
- 1. open PowerShell/terminal in dataModelling directory
- 2. Mac: run 'source venv/bin/activate' command to switch to virtual environment
-    Windows: run 'venv\bin\activate' command to switch to virtual environment
+ 1. open Git Bash (Windows)/terminal in dataModelling directory
+ 2. run 'source venv/bin/activate' command to switch to virtual environment
  3. python -m pip install --user --upgrade pip
  4. run 'pip install --user -r requirements.txt' command to install required packages
  5. run 'python app.py' command to start the service
