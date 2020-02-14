@@ -41,7 +41,7 @@ This should start kafka/zookeeper and create the required topics
 ```
 Note: make sure nothing is running on localhost port 5009 on your system
 
- 1. open cmd/terminal in userManagement directory
+ 1. open Git Bash (Windows)/terminal in userManagement directory
  2. run 'npm install' command to install required packages
  3. run 'node server.js' command to start the service
 ```
@@ -79,7 +79,7 @@ Note: make sure nothing is running on 127.0.0.0:8080 on your system
 
 ### Execute the service
 ```
- 1. open cmd/terminal in data_analysis directory
+ 1. open Git Bash (Windows)/terminal in data_analysis directory
  2. run mvn clean && mvn spring-boot:run command to start the service
 ```
 
@@ -88,7 +88,7 @@ Note: make sure nothing is running on 127.0.0.0:8080 on your system
 ### Execute the service
 ```
 Note: make sure nothing is running on localhost port 8000 on your system
- 1. open cmd/terminal in sessionManagement directory
+ 1. open Git Bash (Windows)/terminal in sessionManagement directory
  2. run 'npm install' command to install required packages
  3. run 'node server.js' command to start the service
 ```
@@ -98,7 +98,7 @@ Note: make sure nothing is running on localhost port 8000 on your system
 ### Execute the service
 ```
 Note: make sure nothing is running on localhost port 5000 on your system
- 1. open cmd/terminal in APIgateway directory
+ 1. open Git Bash (Windows)/terminal in APIgateway directory
  2. run 'npm install' command to install required packages
  3. run 'node server.js' command to start the service
 ```
@@ -109,7 +109,7 @@ Note: make sure nothing is running on localhost port 5000 on your system
 ### Execute the service
 ```
 Note: make sure nothing is running on localhost port 4000 on your system
- 1. open cmd/terminal in frontend directory
+ 1. open Git Bash (Windows)/terminal in frontend directory
  2. run 'npm install' command to install required packages
  3. run 'npm audit fix' command to fix vulnerabilities
  4. run 'npm start' command to start the service
