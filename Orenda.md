@@ -108,7 +108,7 @@ Note: make sure nothing is running on localhost port 5000 on your system
 
 ### Execute the service
 ```
-Note: make sure nothing is running on localhost port 4000 on your system
+Note: make sure nothing is running on localhost port 3000 on your system
  1. open Git Bash (Windows)/terminal in frontend directory
  2. run 'npm install' command to install required packages
  3. run 'npm audit fix' command to fix vulnerabilities
@@ -117,7 +117,7 @@ Note: make sure nothing is running on localhost port 4000 on your system
 
 ***
 ## Accessing the service after the setup is done
- * Now you can go to localhost:4000 to access the services from the User Interface
+ * Now you can go to localhost:3000 to access the services from the User Interface
  * You can create an account by clicking sign up link and providing the necessary details
  * You can login with your credentials
  * You can submit a task by selecting a date and provided radar stations on the 'submit task' tab
