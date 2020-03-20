@@ -1,10 +1,10 @@
  ### Task Summary for Milestone 2
 
 * Containerized each service using docker.
-* Created a Kubernetes cluster with a master node and two worker nodes.
+* Created a Kubernetes cluster with a master node and two worker nodes(VMs created on JetStream). 
 * Deployed micro-services on worker pods using deployment files.
 * Built the CI/CD pipeline using TravisCI
-* On every successful TravisCI build, TravisCI connects to the master node of the kubernetes cluster via ssh and updates the associated pod.
+* On every successful TravisCI build, TravisCI connects to the master node of the kubernetes cluster via ssh with encrypted key and updates the associated pod by running the shell file at the corresponding node.
 
 
 
