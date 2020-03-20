@@ -1,4 +1,14 @@
- ### Run the application on VM Kubernetes cluster
+ ### Task Summary for Milestone 2
+
+* Containerized each service using docker.
+* Created a Kubernetes cluster with a master node and two worker nodes.
+* Deployed micro-services on worker pods using deployment files.
+* Built the CI/CD pipeline using TravisCI
+* On every successful TravisCI build, TravisCI connects to the master node of the kubernetes cluster via ssh and updates the associated pod.
+
+
+
+### Run the application on VM Kubernetes cluster
 
   #### Requirements
 
@@ -10,3 +20,8 @@
   We have setup one master node and 2 worker nodes of kubernetes across three VMs .
   
 We followed this [https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-18-04](https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-18-04) guide to setup the cluster.
+
+We have our master and worker nodes on the following IPs:
+Master node: 149.165.170.101
+Worker 1: 149.165.170.249 
+Worker 2: 149.165.169.39
