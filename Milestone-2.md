@@ -6,7 +6,15 @@
 * Built the CI/CD pipeline using TravisCI
 * On every successful TravisCI build, TravisCI connects to the master node of the kubernetes cluster via ssh with encrypted key and updates the associated pod by running the shell file at the corresponding node.
 
-
+### Commits can be made to the following branches to test the CI/CD pipeline:
+* deployAnalysis
+* deployApi
+* deployFrontend
+* deployKafka
+* deployModelling
+* deployRetrieval
+* deploySession
+* deployUser
 
 ### Run the application on VM Kubernetes cluster
 
