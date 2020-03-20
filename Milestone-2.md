@@ -7,14 +7,14 @@
 * On every successful TravisCI build, TravisCI connects to the master node of the kubernetes cluster via ssh with encrypted key and updates the associated pod by running the shell file at the corresponding node.
 
 ### Commits can be made to the following branches to test the CI/CD pipeline:
-* deployAnalysis
-* deployApi
-* deployFrontend
-* deployKafka
-* deployModelling
-* deployRetrieval
-* deploySession
-* deployUser
+* [deployAnalysis](https://github.com/airavata-courses/Orenda/tree/deployAnalysis)
+* [deployApi](https://github.com/airavata-courses/Orenda/tree/deployApi)
+* [deployFrontend](https://github.com/airavata-courses/Orenda/tree/deployFrontend)
+* [deployKafka](https://github.com/airavata-courses/Orenda/tree/deployKafka)
+* [deployModelling](https://github.com/airavata-courses/Orenda/tree/deployModelling)
+* [deployRetrieval](https://github.com/airavata-courses/Orenda/tree/deployRetrieval)
+* [deploySession](https://github.com/airavata-courses/Orenda/tree/deploySession)
+* [deployUser](https://github.com/airavata-courses/Orenda/tree/deployUser)
 
 ### Run the application on VM Kubernetes cluster
 
