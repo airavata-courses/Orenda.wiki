@@ -22,6 +22,6 @@
 We followed this [https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-18-04](https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-18-04) guide to setup the cluster.
 
 We have our master and worker nodes on the following IPs:
-Master node: 149.165.170.101
-Worker 1: 149.165.170.249 
-Worker 2: 149.165.169.39
+* Master node: 149.165.170.101
+* Worker 1: 149.165.170.249 
+* Worker 2: 149.165.169.39
