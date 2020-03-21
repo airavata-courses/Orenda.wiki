@@ -1,10 +1,10 @@
- ## Task Summary for Milestone 2
+ ## Task Summary for Milestone 2 (All the work on top of Milestone 1)
 
 * Containerized each service using docker.
 * Created a Kubernetes cluster with a master node and two worker nodes(VMs created on JetStream). 
 * Deployed micro-services on worker pods using deployment files.
 * Built the CI/CD pipeline using TravisCI
-* On every successful TravisCI build, TravisCI connects to the master node of the kubernetes cluster via ssh with encrypted key and updates the associated pod by running the shell file at the corresponding node.
+* On every successful TravisCI build, TravisCI connects to the master node of the Kubernetes cluster via ssh with encrypted key and updates the associated pod by running the shell file at the corresponding node.
 
  ## Commits can be made to the following branches to test the CI/CD pipeline (these branches can used to refer our updated code for each deployed microservices):
 * [deployAnalysis](https://github.com/airavata-courses/Orenda/tree/deployAnalysis)
@@ -24,7 +24,7 @@ Our website is deployed at: http://149.165.170.101:30002
   ### Setting up a VM cluster from scratch
   
   We have setup one master node and 2 worker nodes of kubernetes across three VMs using commands given at [https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/35913730/OpenStack+command+line](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/35913730/OpenStack+command+line).
-  
+
 We followed this [https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-18-04](https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-18-04) guide to setup the cluster.
 
 We have our master and worker nodes on the following IPs:
@@ -32,7 +32,9 @@ We have our master and worker nodes on the following IPs:
 * Worker 1: 149.165.170.249 
 * Worker 2: 149.165.169.39
 
-You will have to get your publice key added to our VM instance before you can make ssh connection (provide us with your ssh public key for the same).
+All the microservices are running in the autoscale configuration where pods autoscale depending on the load keeping the average utilization at 50% per pod. 
+
+You will have to get your public key added to our VM instance before you can make ssh connection (provide us with your ssh public key for the same).
 You can ssh at ubuntu@149.165.171.168 and run kubectl get nodes to check the running nodes.
 Find instructions [here](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/35913730/OpenStack+command+line)
 ### Setting up your VM cluster with our automated scripts
