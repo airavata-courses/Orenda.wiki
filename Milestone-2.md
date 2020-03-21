@@ -31,6 +31,7 @@ We have our master and worker nodes on the following IPs:
 * Master node: 149.165.170.101
 * Worker 1: 149.165.170.249 
 * Worker 2: 149.165.169.39
+* INFO: The master node should not be deleted as part of testing.
 
 All the microservices are running in the autoscale configuration where pods autoscale depending on the load keeping the average utilization at 50% per pod. 
 
