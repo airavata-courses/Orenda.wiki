@@ -63,4 +63,38 @@ All the micro-services will be deployed with autoscaling from 1 to 10  pods depe
 * You can check the pods by running 'kubectl get pods'
     
 
-##Graph results
+## 1 Replica:
+
+# Login
+Graph
+Summary
+# Register
+Graph
+Summary
+# Dashboard
+Graph
+Summary
+
+## 3 Replicas:
+
+# Login
+Graph
+Summary
+# Register
+Graph
+Summary
+# Dashboard
+Graph
+Summary
+
+## 5 Replicas:
+
+# Login
+Graph
+Summary
+# Register
+Graph
+Summary
+# Dashboard
+Graph
+Summary
