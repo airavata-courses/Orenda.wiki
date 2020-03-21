@@ -68,33 +68,33 @@ All the micro-services will be deployed with autoscaling from 1 to 10  pods depe
 #### Login
 Graph
 Summary
-# Register
+#### Register
 Graph
 Summary
-# Dashboard
-Graph
-Summary
-
-## 3 Replicas:
-
-# Login
-Graph
-Summary
-# Register
-Graph
-Summary
-# Dashboard
+#### Dashboard
 Graph
 Summary
 
-## 5 Replicas:
+### 3 Replicas:
 
-# Login
+#### Login
 Graph
 Summary
-# Register
+#### Register
 Graph
 Summary
-# Dashboard
+#### Dashboard
+Graph
+Summary
+
+### 5 Replicas:
+
+#### Login
+Graph
+Summary
+#### Register
+Graph
+Summary
+#### Dashboard
 Graph
 Summary
