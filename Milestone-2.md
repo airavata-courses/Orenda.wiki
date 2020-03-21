@@ -48,7 +48,7 @@ We have our master and worker nodes on the following IPs:
     After the above command is executed, your Kubernetes cluster is created and you can verify that by using the below command:
     ssh -i <--sshKeyName--> ubuntu@your.ip.number.here(use master node's ip)
     run 'kubectl get nodes' to verify the creation of master and worker nodes in Kubernetes cluster.
-After your cluser is created, you need to copy/create deployFiles folder and all files inside it in your master machine. Keeping all the files in a folder run bash "deploy.sh" at your master machines terminal.
+After your cluser is created, you need to copy/create deployFiles folder and all files inside it in your master machine. Keeping all the files in a folder run bash "/path/to/file/deploy.sh" at your master machines terminal.
 All the microservices will be deployed with autoscaling from 1 to 10  pods depending on pods. You can check the pods by running 'kubectl get pods'
     
 
