@@ -67,51 +67,27 @@ All the micro-services will be deployed with autoscaling from 1 to 10  pods depe
 
 ### Login
 #### Graph
-300 threads
-![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/1%20replica/300.png)
-500 threads
-![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/1%20replica/500%20new..png)
 1000 threads
 ![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/1%20replica/1000.png)
 
 #### Summary Report
-300 threads
-![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/1%20replica/300..png)
-500 threads
-![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/1%20replica/500%20new.png)
 1000 threads
 ![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/1%20replica/1000.1.png)
 
 ### Register
 #### Graph:
-100 threads
-![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/1%20Replica/100.png)
-300 threads
-![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/1%20Replica/300.png)
 500 threads
 ![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/1%20Replica/500new..png)
 #### Summary Report:
-100 threads
-![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/1%20Replica/100..png)
-300 threads
-![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/1%20Replica/300..png)
 500 threads
 https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/1%20Replica/500new.png
 
 ### Dashboard
 #### Graph:
-200 threads
-![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/1%20Replica/200..png)
-500 threads
-![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/1%20Replica/500.png)
 1000 threads
 ![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/1%20Replica/200.png)
 
 #### Summary Report:
-200 threads
-![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/1%20Replica/200.png)
-500 threads
-![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/1%20Replica/500..png)
 1000 threads
 ![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/1%20Replica/1000.png)
 
@@ -119,55 +95,46 @@ https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreens
 
 ### Login
 #### Graph:
-200 threads
-200 threads
-200 threads
+700 threads
+https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/3%20replicas/700.png
 #### Summary Report:
-200 threads
-200 threads
-200 threads
+700 threads
+https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/3%20replicas/700..png
 
 ### Register
 #### Graph:
-200 threads
-200 threads
-200 threads
+500 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/3%20Replicas/500new..png)
 #### Summary Report:
-200 threads
-200 threads
-200 threads
+500 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/3%20Replicas/500new.png)
 
 ### Dashboard
 #### Graph:
-200 threads
-200 threads
-200 threads
+1500 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/3%20Replicas/1500%20new..png)
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/3%20Replicas/1500%20new...png)
 #### Summary Report:
-200 threads
-200 threads
-200 threads
+1500 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/3%20Replicas/1500%20new.png)
 
 ## 5 Replicas:
 
 ### Login
 #### Graph:
-200 threads
-200 threads
-200 threads
+700 threads
+
 #### Summary Report:
 200 threads
-200 threads
-200 threads
+![](![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/5%20Replicas/700.png))
 
 ### Register
 #### Graph:
-200 threads
-200 threads
-200 threads
+500 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/5%20Replicas/500..png)
 #### Summary Report:
-200 threads
-200 threads
-200 threads
+500 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/5%20Replicas/500.png)
 
 ### Dashboard
 #### Graph:
