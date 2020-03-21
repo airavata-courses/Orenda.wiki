@@ -35,8 +35,6 @@ We have our master and worker nodes on the following IPs:
 * Worker 2: 149.165.169.39
 
 ### Automate/Scripts
-    * Folder containing scripts are on branch scripts
-    *Steps to Create VMs
     -> git clone -b scripts https://github.com/airavata-courses/Orenda.git
     -> Already created Security group,network, router, subnet and verified ssh key on jetstream.
     -> Public and private ssh keys are needed used for openstack jetstream and openrc.sh (named as opensh.rc) config file is required.
