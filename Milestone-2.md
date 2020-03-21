@@ -35,14 +35,21 @@ We have our master and worker nodes on the following IPs:
 * Worker 2: 149.165.169.39
 
 ### Automate/Scripts
+
+## Prerequisites
+    ->  Already created Security group, network, router, subnet and verified ssh key on jetstream
+    ->  Public and private ssh keys that are used for OpenStack jetstream and openrc.sh (named as opensh.rc) config file 
+
+## Steps to follow
+
     -> git clone -b scripts https://github.com/airavata-courses/Orenda.git
-    -> Already created Security group, network, router, subnet and verified ssh key on jetstream is required.
-    -> Public and private ssh keys are used for OpenStack jetstream and openrc.sh (named as opensh.rc) config file is required.
     -> Place your openrc.sh file, public and private keys in git cloned folder
     -> cd automation/shellScripts 
     -> run 'bash preProcess.sh' (Windows user can use git bash) and follow the instructions given on terminal (names should be provided properly)
-    -> After the above instructions have completed execution you will get master and workers ip address which you need to add in Kubernetes/hosts file.
-    Give path for private ssh key for 'ansible_ssh_private_key_file=' in automation/kubernetes/hosts file.
+*  After the above instructions have completed execution you will get master and workers ip address
+
+-> Add the displayed master and worker ip address to the Kubernetes/hosts file.
+    -> Give path for private ssh key for 'ansible_ssh_private_key_file=' in automation/kubernetes/hosts file.
     Replace path for the public key at last line in automation/kubernetes/initial.yml file.
     -> run 'bash ansible.sh'
     After the above command is executed, your Kubernetes cluster is created and you can verify that by using the below command:
