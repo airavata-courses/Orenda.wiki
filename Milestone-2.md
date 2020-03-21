@@ -16,14 +16,11 @@
 * [deploySession](https://github.com/airavata-courses/Orenda/tree/deploySession)
 * [deployUser](https://github.com/airavata-courses/Orenda/tree/deployUser)
 
-## Run the application on VM Kubernetes cluster
+## Running the application on VM Kubernetes cluster
 
-  ### Prerequisites
+Our website is deployed at: http://149.165.170.101:30002
 
-  - Kubernetes cluster set up on the VMs in jetstream
-
- 
-  ### Steps to set up VM Cluster
+  ### Setting up a VM cluster from scratch
   
   We have setup one master node and 2 worker nodes of kubernetes across three VMs .
   
@@ -34,13 +31,13 @@ We have our master and worker nodes on the following IPs:
 * Worker 1: 149.165.170.249 
 * Worker 2: 149.165.169.39
 
-## Automate/Scripts
+### Setting up your VM cluster with our automated scripts
 
-### Prerequisites
+#### Prerequisites
     ->  Already created Security group, network, router, subnet and verified ssh key on jetstream
     ->  Public and private ssh keys that are used for OpenStack jetstream and openrc.sh (named as opensh.rc) config file 
 
-### Steps to follow
+#### Steps to follow
 
 * git clone -b scripts https://github.com/airavata-courses/Orenda.git
 * Place your openrc.sh file, public and private keys in git cloned folder
