@@ -72,7 +72,13 @@ Summary
 Graph
 Summary
 #### Dashboard
-Graph
+Graph:
+200 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/1%20Replica/200..png)
+500 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/1%20Replica/500.png)
+1000 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/1%20Replica/200.png)
 Summary
 
 ### 3 Replicas:
