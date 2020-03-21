@@ -15,14 +15,15 @@
 * [deployRetrieval](https://github.com/airavata-courses/Orenda/tree/deployRetrieval)
 * [deploySession](https://github.com/airavata-courses/Orenda/tree/deploySession)
 * [deployUser](https://github.com/airavata-courses/Orenda/tree/deployUser)
-
+* -> git clone -b [branchname] https://github.com/airavata-courses/Orenda.git
 ## Running the application on VM Kubernetes cluster
 
 Our website is deployed at: http://149.165.170.101:30002
-
+### Architecture
+![](https://github.com/airavata-courses/Orenda/blob/develop/Architecture.png)
   ### Setting up a VM cluster from scratch
   
-  We have setup one master node and 2 worker nodes of kubernetes across three VMs .
+  We have setup one master node and 2 worker nodes of kubernetes across three VMs using commands given at [https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/35913730/OpenStack+command+line](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/35913730/OpenStack+command+line).
   
 We followed this [https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-18-04](https://www.digitalocean.com/community/tutorials/how-to-create-a-kubernetes-cluster-using-kubeadm-on-ubuntu-18-04) guide to setup the cluster.
 
@@ -30,6 +31,8 @@ We have our master and worker nodes on the following IPs:
 * Master node: 149.165.170.101
 * Worker 1: 149.165.170.249 
 * Worker 2: 149.165.169.39
+
+You can ssh at ubuntu@149.165.171.168 and run kubectl get nodes to check the running nodes.
 
 ### Setting up your VM cluster with our automated scripts
 
@@ -59,11 +62,11 @@ Run 'kubectl get nodes'
 
 * After your cluster is created, copy/create the 'deployFiles' folder and all files inside it in your master machine. 
 * Run bash "/path/to/file/deploy.sh" at your master machines terminal.
-All the micro-services will be deployed with autoscaling from 1 to 10  pods depending on pods. 
+All the micro-services will be deployed with autoscaling from 1 to 10  pods depending on the load keeping the average utilization at 50% per pod. 
 * You can check the pods by running 'kubectl get pods'
     
 ## Performance Testing using JMeter
-*pyimgur is being used to store the plots of radar files. It allows only a limited number of requests to be processed and declines the rest.
+* pyImgur is being used to store the plots of radar files. It allows only a limited number of requests to be processed and declines the rest.
 ## 1 Replica:
 
 ### Login
