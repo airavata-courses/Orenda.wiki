@@ -33,7 +33,7 @@ We have our master and worker nodes on the following IPs:
 * Worker 2: 149.165.169.39
 
 You can ssh at ubuntu@149.165.171.168 and run kubectl get nodes to check the running nodes.
-
+Find instructions [here](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/35913730/OpenStack+command+line)
 ### Setting up your VM cluster with our automated scripts
 
 #### Prerequisites
@@ -54,7 +54,9 @@ You can ssh at ubuntu@149.165.171.168 and run kubectl get nodes to check the run
 *  Replace path for the public key in the last line in automation/kubernetes/initial.yml file.
 *  run 'bash ansible.sh'
 
-* After the above command is executed, your Kubernetes cluster is created and you can verify that by using the below command: ssh -i <--sshKeyName--> ubuntu@your.ip.number.here(use master node's ip)
+* After the above command is executed, your Kubernetes cluster is created and you can verify that by using the below command: ssh -i <--sshKeyName--> ubuntu@your.ip.number.here(use master node's ip).
+Find instructions [here](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/35913730/OpenStack+command+line)
+
 ```
 To verify the creation of master and worker nodes in Kubernetes cluster:
 Run 'kubectl get nodes'
