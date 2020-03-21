@@ -34,4 +34,24 @@ We have our master and worker nodes on the following IPs:
 * Worker 1: 149.165.170.249 
 * Worker 2: 149.165.169.39
 
+### Automate/Scripts
+    * Folder containing scripts are on branch scripts
+    *Steps to Create VMs
+    -> git clone -b scripts https://github.com/airavata-courses/Orenda.git
+    -> Already created Security group,network, router, subnet and verified ssh key on jetstream.
+    -> Public and private ssh keys are needed used for openstack jetstream and openrc.sh (named as opensh.rc) config file is required.
+    -> Place your openrc.sh file, public and private keys in git cloned folder
+    -> cd shellScripts 
+    -> run 'bash preProcess.sh' (Windows user can use git bash) and follow the instructions given on terminal (names should be provided properly)
+    -> After above instructions has completed execution you will get master and workers ip address which you need to add in kubernetes/hosts file.
+    Give path for private ssh key for 'ansible_ssh_private_key_file=' in automation/kubernetes/hosts file.
+    Replace path for public key at last line in automation/kubernetes/initial.yml file.
+    -> run 'bash ansible.sh'
+    After above command is executed, your kubernetes cluber is created and you can verify that by using the below command:
+    ssh -i <--sshKeyName--> ubuntu@your.ip.number.here(use master node's ip)
+    run 'kubectl get nodes' to verify creation of master and worker nodes in kubernetes cluster.
+After your cluser is created, you need to copy/create deployFiles folder and all files inside it in your master machine. Keeping all the files in a folder run bash "deploy.sh" at your master machines terminal.
+All the microservices will be deployed with autoscaling from 1 to 10  pods depending on pods. You can check the pods by running 'kubectl get pods'
+    
+
 ##Graph results
