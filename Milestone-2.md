@@ -42,21 +42,26 @@ We have our master and worker nodes on the following IPs:
 
 ## Steps to follow
 
-    -> git clone -b scripts https://github.com/airavata-courses/Orenda.git
-    -> Place your openrc.sh file, public and private keys in git cloned folder
-    -> cd automation/shellScripts 
-    -> run 'bash preProcess.sh' (Windows user can use git bash) and follow the instructions given on terminal (names should be provided properly)
-*  After the above instructions have completed execution you will get master and workers ip address
+* git clone -b scripts https://github.com/airavata-courses/Orenda.git
+* Place your openrc.sh file, public and private keys in git cloned folder
+* cd automation/shellScripts 
+*  run 'bash preProcess.sh' (Windows user can use git bash) and follow the instructions given on terminal (names should be provided properly)
 
--> Add the displayed master and worker ip address to the Kubernetes/hosts file.
-    -> Give path for private ssh key for 'ansible_ssh_private_key_file=' in automation/kubernetes/hosts file.
-    Replace path for the public key at last line in automation/kubernetes/initial.yml file.
-    -> run 'bash ansible.sh'
-    After the above command is executed, your Kubernetes cluster is created and you can verify that by using the below command:
-    ssh -i <--sshKeyName--> ubuntu@your.ip.number.here(use master node's ip)
-    run 'kubectl get nodes' to verify the creation of master and worker nodes in Kubernetes cluster.
-After your cluser is created, you need to copy/create deployFiles folder and all files inside it in your master machine. Keeping all the files in a folder run bash "/path/to/file/deploy.sh" at your master machines terminal.
-All the microservices will be deployed with autoscaling from 1 to 10  pods depending on pods. You can check the pods by running 'kubectl get pods'
+```After the above instructions have completed execution you will get master and workers ip address```
+    
+*  Add the displayed master and worker ip address to the Kubernetes/hosts file.
+*  Give path for private ssh key for 'ansible_ssh_private_key_file=' in automation/kubernetes/hosts file.
+*  Replace path for the public key in the last line in automation/kubernetes/initial.yml file.
+*  run 'bash ansible.sh'
+
+* After the above command is executed, your Kubernetes cluster is created and you can verify that by using the below command: ssh -i <--sshKeyName--> ubuntu@your.ip.number.here(use master node's ip)
+
+* To verify the creation of master and worker nodes in Kubernetes cluster:
+Run 'kubectl get nodes'
+
+* After your cluster is created, you need to copy/create deployFiles folder and all files inside it in your master machine. Keeping all the files in a folder run bash "/path/to/file/deploy.sh" at your master machines terminal.
+All the micro-services will be deployed with autoscaling from 1 to 10  pods depending on pods. 
+* You can check the pods by running 'kubectl get pods'
     
 
 ##Graph results
