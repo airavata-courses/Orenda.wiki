@@ -63,7 +63,7 @@ All the micro-services will be deployed with autoscaling from 1 to 10  pods depe
 * You can check the pods by running 'kubectl get pods'
     
 ## Performance Testing using JMeter
-*pyimgur is being used to store the plots of radar files. It allows only a limited number requests and declines the rest.
+*pyimgur is being used to store the plots of radar files. It allows only a limited number of requests to be processed and declines the rest.
 ## 1 Replica:
 
 ### Login
