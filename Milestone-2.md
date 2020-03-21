@@ -63,44 +63,150 @@ All the micro-services will be deployed with autoscaling from 1 to 10  pods depe
 * You can check the pods by running 'kubectl get pods'
     
 
-### 1 Replica:
+## 1 Replica:
 
-#### Login
-Graph
-Summary
-#### Register
-Graph
-Summary
-#### Dashboard
-Graph:
+### Login
+#### Graph
+300 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/1%20replica/300.png)
+500 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/1%20replica/500%20new..png)
+1000 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/1%20replica/1000.png)
+
+#### Summary Report
+300 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/1%20replica/300..png)
+500 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/1%20replica/500%20new.png)
+1000 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/1%20replica/1000.1.png)
+
+### Register
+#### Graph:
+100 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/1%20Replica/100.png)
+300 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/1%20Replica/300.png)
+500 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/1%20Replica/500new..png)
+#### Summary Report:
+100 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/1%20Replica/100..png)
+300 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/1%20Replica/300..png)
+500 threads
+https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Register/1%20Replica/500new.png
+
+### Dashboard
+#### Graph:
 200 threads
 ![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/1%20Replica/200..png)
 500 threads
 ![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/1%20Replica/500.png)
 1000 threads
 ![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/1%20Replica/200.png)
-Summary
 
-### 3 Replicas:
+#### Summary Report:
+200 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/1%20Replica/200.png)
+500 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/1%20Replica/500..png)
+1000 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/1%20Replica/1000.png)
 
-#### Login
-Graph
-Summary
-#### Register
-Graph
-Summary
-#### Dashboard
-Graph
-Summary
+## 3 Replicas:
 
-### 5 Replicas:
+### Login
+#### Graph:
+200 threads
+200 threads
+200 threads
+#### Summary Report:
+200 threads
+200 threads
+200 threads
 
-#### Login
-Graph
-Summary
-#### Register
-Graph
-Summary
-#### Dashboard
-Graph
-Summary
+### Register
+#### Graph:
+200 threads
+200 threads
+200 threads
+#### Summary Report:
+200 threads
+200 threads
+200 threads
+
+### Dashboard
+#### Graph:
+200 threads
+200 threads
+200 threads
+#### Summary Report:
+200 threads
+200 threads
+200 threads
+
+## 5 Replicas:
+
+### Login
+#### Graph:
+200 threads
+200 threads
+200 threads
+#### Summary Report:
+200 threads
+200 threads
+200 threads
+
+### Register
+#### Graph:
+200 threads
+200 threads
+200 threads
+#### Summary Report:
+200 threads
+200 threads
+200 threads
+
+### Dashboard
+#### Graph:
+200 threads
+200 threads
+200 threads
+#### Summary Report:
+200 threads
+200 threads
+200 threads
+
+## Elastic Resources:
+
+### Login
+#### Graph:
+200 threads
+200 threads
+200 threads
+#### Summary Report:
+200 threads
+200 threads
+200 threads
+
+### Register
+#### Graph:
+200 threads
+200 threads
+200 threads
+#### Summary Report:
+200 threads
+200 threads
+200 threads
+
+### Dashboard
+#### Graph:
+200 threads
+200 threads
+200 threads
+#### Summary Report:
+200 threads
+200 threads
+200 threads
