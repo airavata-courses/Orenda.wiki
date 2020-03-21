@@ -123,10 +123,10 @@ All the micro-services will be deployed with autoscaling from 1 to 10  pods depe
 ### Login
 #### Graph:
 700 threads
-
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/5%20Replicas/700..png)
 #### Summary Report:
-200 threads
-![](![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/5%20Replicas/700.png))
+700 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/5%20Replicas/700.png)
 
 ### Register
 #### Graph:
