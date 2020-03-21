@@ -6,7 +6,7 @@
 * Built the CI/CD pipeline using TravisCI
 * On every successful TravisCI build, TravisCI connects to the master node of the kubernetes cluster via ssh with encrypted key and updates the associated pod by running the shell file at the corresponding node.
 
- ## Commits can be made to the following branches to test the CI/CD pipeline:
+ ## Commits can be made to the following branches to test the CI/CD pipeline (these branches can used to refer our updated code for each deployed microservices):
 * [deployAnalysis](https://github.com/airavata-courses/Orenda/tree/deployAnalysis)
 * [deployApi](https://github.com/airavata-courses/Orenda/tree/deployApi)
 * [deployFrontend](https://github.com/airavata-courses/Orenda/tree/deployFrontend)
@@ -32,6 +32,7 @@ We have our master and worker nodes on the following IPs:
 * Worker 1: 149.165.170.249 
 * Worker 2: 149.165.169.39
 
+You will have to get your publice key added to our VM instance before you can make ssh connection (provide us with your ssh public key for the same).
 You can ssh at ubuntu@149.165.171.168 and run kubectl get nodes to check the running nodes.
 Find instructions [here](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/35913730/OpenStack+command+line)
 ### Setting up your VM cluster with our automated scripts
