@@ -37,7 +37,7 @@ We have our master and worker nodes on the following IPs:
 ### Automate/Scripts
     -> git clone -b scripts https://github.com/airavata-courses/Orenda.git
     -> Already created Security group,network, router, subnet and verified ssh key on jetstream is required.
-    -> Public and private ssh keys are needed used for openstack jetstream and openrc.sh (named as opensh.rc) config file is required.
+    -> Public and private ssh keys are used for openstack jetstream and openrc.sh (named as opensh.rc) config file is required.
     -> Place your openrc.sh file, public and private keys in git cloned folder
     -> cd shellScripts 
     -> run 'bash preProcess.sh' (Windows user can use git bash) and follow the instructions given on terminal (names should be provided properly)
