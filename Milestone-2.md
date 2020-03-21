@@ -69,6 +69,7 @@ Run 'kubectl get nodes'
 * Run bash "/path/to/file/deploy.sh" at your master machines terminal.
 All the micro-services will be deployed with autoscaling from 1 to 10  pods depending on the load keeping the average utilization at 50% per pod. 
 * You can check the pods by running 'kubectl get pods'
+* You can access the services at [masterIP]:30002
     
 ## Performance Testing using JMeter
 * pyImgur is being used to store the plots of radar files. It allows only a limited number of requests to be processed and declines the rest.
