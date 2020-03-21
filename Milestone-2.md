@@ -33,3 +33,5 @@ We have our master and worker nodes on the following IPs:
 * Master node: 149.165.170.101
 * Worker 1: 149.165.170.249 
 * Worker 2: 149.165.169.39
+
+##Graph results
