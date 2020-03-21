@@ -96,10 +96,10 @@ https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreens
 ### Login
 #### Graph:
 700 threads
-https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/3%20replicas/700.png
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/3%20replicas/700.png)
 #### Summary Report:
 700 threads
-https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/3%20replicas/700..png
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/3%20replicas/700..png)
 
 ### Register
 #### Graph:
@@ -138,42 +138,36 @@ https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreens
 
 ### Dashboard
 #### Graph:
-200 threads
-200 threads
-200 threads
+1000 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/5%20Replicas/1000.png)
 #### Summary Report:
-200 threads
-200 threads
-200 threads
+1000 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/5%20Replicas/1000..png)
 
 ## Elastic Resources:
 
 ### Login
 #### Graph:
-200 threads
-200 threads
-200 threads
+700 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/Elastic/700..png)
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/Elastic/700.1.png)
 #### Summary Report:
-200 threads
-200 threads
-200 threads
+700 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/Elastic/700.png)
 
 ### Register
 #### Graph:
-200 threads
-200 threads
-200 threads
+700 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/Elastic/700..png)
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/Elastic/700.1.png)
 #### Summary Report:
-200 threads
-200 threads
-200 threads
+700 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Login/Elastic/700.png)
 
 ### Dashboard
 #### Graph:
-200 threads
-200 threads
-200 threads
+1500 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/Elastic/1500..png)
 #### Summary Report:
-200 threads
-200 threads
-200 threads
+1500 threads
+![](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Dashboard/Elastic/1500.png)
