@@ -1,4 +1,4 @@
- ### Task Summary for Milestone 2
+ ## Task Summary for Milestone 2
 
 * Containerized each service using docker.
 * Created a Kubernetes cluster with a master node and two worker nodes(VMs created on JetStream). 
@@ -6,7 +6,7 @@
 * Built the CI/CD pipeline using TravisCI
 * On every successful TravisCI build, TravisCI connects to the master node of the kubernetes cluster via ssh with encrypted key and updates the associated pod by running the shell file at the corresponding node.
 
-### Commits can be made to the following branches to test the CI/CD pipeline:
+ ## Commits can be made to the following branches to test the CI/CD pipeline:
 * [deployAnalysis](https://github.com/airavata-courses/Orenda/tree/deployAnalysis)
 * [deployApi](https://github.com/airavata-courses/Orenda/tree/deployApi)
 * [deployFrontend](https://github.com/airavata-courses/Orenda/tree/deployFrontend)
@@ -16,14 +16,14 @@
 * [deploySession](https://github.com/airavata-courses/Orenda/tree/deploySession)
 * [deployUser](https://github.com/airavata-courses/Orenda/tree/deployUser)
 
-### Run the application on VM Kubernetes cluster
+## Run the application on VM Kubernetes cluster
 
-  #### Requirements
+  ### Prerequisites
 
   - Kubernetes cluster set up on the VMs in jetstream
 
  
-  #### Steps to set up VM Cluster
+  ### Steps to set up VM Cluster
   
   We have setup one master node and 2 worker nodes of kubernetes across three VMs .
   
@@ -34,13 +34,13 @@ We have our master and worker nodes on the following IPs:
 * Worker 1: 149.165.170.249 
 * Worker 2: 149.165.169.39
 
-### Automate/Scripts
+## Automate/Scripts
 
-## Prerequisites
+### Prerequisites
     ->  Already created Security group, network, router, subnet and verified ssh key on jetstream
     ->  Public and private ssh keys that are used for OpenStack jetstream and openrc.sh (named as opensh.rc) config file 
 
-## Steps to follow
+### Steps to follow
 
 * git clone -b scripts https://github.com/airavata-courses/Orenda.git
 * Place your openrc.sh file, public and private keys in git cloned folder
@@ -55,11 +55,13 @@ We have our master and worker nodes on the following IPs:
 *  run 'bash ansible.sh'
 
 * After the above command is executed, your Kubernetes cluster is created and you can verify that by using the below command: ssh -i <--sshKeyName--> ubuntu@your.ip.number.here(use master node's ip)
-
-* To verify the creation of master and worker nodes in Kubernetes cluster:
+```
+To verify the creation of master and worker nodes in Kubernetes cluster:
 Run 'kubectl get nodes'
+```
 
-* After your cluster is created, you need to copy/create deployFiles folder and all files inside it in your master machine. Keeping all the files in a folder run bash "/path/to/file/deploy.sh" at your master machines terminal.
+* After your cluster is created, copy/create the 'deployFiles' folder and all files inside it in your master machine. 
+* Run bash "/path/to/file/deploy.sh" at your master machines terminal.
 All the micro-services will be deployed with autoscaling from 1 to 10  pods depending on pods. 
 * You can check the pods by running 'kubectl get pods'
     
