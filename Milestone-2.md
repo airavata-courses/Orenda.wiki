@@ -74,6 +74,7 @@ All the micro-services will be deployed with autoscaling from 1 to 10  pods depe
     
 ## Performance Testing using JMeter
 * pyImgur is being used to store the plots of radar files. It allows only a limited number of requests to be processed and declines the rest.
+* You can test yourself using [this](https://github.com/airavata-courses/Orenda/blob/jmeter-screenshots/jmeterScreenshots/Orenda%201.jmx) file on Jmeter.
 ## 1 Replica:
 
 ### Login
