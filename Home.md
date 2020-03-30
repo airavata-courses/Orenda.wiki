@@ -9,7 +9,7 @@
 
 # The Architecture
 
-![](https://github.com/airavata-courses/Orenda/blob/develop/Architecture.jpg)
+![](https://github.com/airavata-courses/Orenda/blob/develop/Architecture.png)
 
 # User Experience
 
