@@ -15,7 +15,7 @@
 * [deploySession](https://github.com/airavata-courses/Orenda/tree/deploySession)
 * [deployUser](https://github.com/airavata-courses/Orenda/tree/deployUser)
 * -> git clone -b [branchname] https://github.com/airavata-courses/Orenda.git
-* -> Kafka configuration/deployment files are on [deployUser](https://github.com/airavata-courses/Orenda/tree/deployKafka) branch
+* -> Kafka configuration/deployment files are on [deployKafka](https://github.com/airavata-courses/Orenda/tree/deployKafka) branch
 
 ## Running the application on VM Kubernetes cluster
 
