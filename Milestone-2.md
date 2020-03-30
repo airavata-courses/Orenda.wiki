@@ -10,7 +10,6 @@
 * [deployAnalysis](https://github.com/airavata-courses/Orenda/tree/deployAnalysis)
 * [deployApi](https://github.com/airavata-courses/Orenda/tree/deployApi)
 * [deployFrontend](https://github.com/airavata-courses/Orenda/tree/deployFrontend)
-* [deployKafka](https://github.com/airavata-courses/Orenda/tree/deployKafka)
 * [deployModelling](https://github.com/airavata-courses/Orenda/tree/deployModelling)
 * [deployRetrieval](https://github.com/airavata-courses/Orenda/tree/deployRetrieval)
 * [deploySession](https://github.com/airavata-courses/Orenda/tree/deploySession)
