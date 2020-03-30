@@ -20,7 +20,7 @@
 
 # Project Milestiones
 
- * [Project Milestone 1](https://github.com/airavata-courses/Orenda/wiki/Orenda)
+ * [Project Milestone 1](https://github.com/airavata-courses/Orenda/wiki/Milestone-1)
  * [Project Milestone 2](https://github.com/airavata-courses/Orenda/wiki/Milestone-2)
 
 
