@@ -15,6 +15,8 @@
 * [deploySession](https://github.com/airavata-courses/Orenda/tree/deploySession)
 * [deployUser](https://github.com/airavata-courses/Orenda/tree/deployUser)
 * -> git clone -b [branchname] https://github.com/airavata-courses/Orenda.git
+* -> Kafka configuration/deployment files are on [deployUser](https://github.com/airavata-courses/Orenda/tree/deployKafka) branch
+
 ## Running the application on VM Kubernetes cluster
 
 Our website is deployed at: http://149.165.170.101:30002
