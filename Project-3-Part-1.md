@@ -13,7 +13,7 @@ Our weather forecasting system shows various shortcomings and vulnerabilities, w
     * We also want to enhance our system with one of the deployment/release strategies such as Canary/blue-green deployment, etc.
 
 * ## Implementation Plan
-     The implementation plan has been divided into phases for our convenience.
+     The implementation plan has been divided into phases for convenience.
     * ### Phase 1
         In Phase 1, we plan to integrate data plane(interconnected side-car proxies) and control plane(components to configure sidecar proxies and collect metrics) for service mesh.
 
