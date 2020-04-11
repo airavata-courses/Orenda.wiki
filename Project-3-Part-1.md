@@ -1,6 +1,6 @@
 
 * ## Problem Statement
-Our weather forecasting system shows various shortcomings and vulnerabilities, which we intend to improve in this phase of milestone
+  Our weather forecasting system shows various shortcomings and vulnerabilities, which we intend to improve in this phase of milestone
 
   * Our system does not address an architecture or does not have a configuration that ensures reliable routing of requests from one service to another service. Thus, there is no guarantee of a request being processed successfully with requests being load-balanced between several instances of the services, that can avoid the extensive backlog of requests. Also, there is no way to stop requests from routing to a poorly behaving service.
   * No proper logging or tracing of requests is being implemented that can help debug the system conveniently.
