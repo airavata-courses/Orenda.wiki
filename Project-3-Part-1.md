@@ -2,7 +2,7 @@
 
 * ## Problem Statement
   * Our system does not address an architecture or does not have a configuration that ensures reliable routing of requests from one service to another service. Thus, there is no guarantee of a request being processed successfully with requests being load-balanced between several instances of the services, that can avoid the extensive backlog of requests. Also, there is no way to stop requests from routing to a poorly behaving service.
-  * No proper logging or tracing of requests is being recorded that can help debug the system conveniently.
+  * No proper logging or tracing of requests is being implemented that can help debug the system conveniently.
   * The system is vulnerable and does not comprise any encryption methods to make the requests between services more secure nor does it authenticate services before routing the requests.
   * Improvements are needed in case of deployment strategies to have minimal or no downtime while introducing new service or updating an service and network complications while setting up  the services.
 
