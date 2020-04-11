@@ -37,7 +37,7 @@ We have our master and worker nodes on the following IPs:
 All the microservices are running in the autoscale configuration where pods autoscale depending on the load keeping the average utilization at 50% per pod. 
 
 You will have to get your public key added to our VM instance before you can make ssh connection (provide us with your ssh public key for the same).
-You can ssh at ubuntu@149.165.171.168 and run kubectl get nodes to check the running nodes.
+You can ssh at ubuntu@149.165.170.101 and run kubectl get nodes to check the running nodes.
 Find instructions [here](https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/35913730/OpenStack+command+line)
 ### Setting up your VM cluster with our automated scripts
 
