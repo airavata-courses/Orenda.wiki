@@ -23,7 +23,7 @@
 
 # Overview
 - Access the application here - http://149.165.170.101:32045/
-- ssh in master node - sh -i path/to/public/key 149.165.170.101
+- ssh in master node - sh -i path/to/public/key ubuntu@149.165.170.101
 - Access kiali here (username/password= admin) - http://149.165.170.101:32537/
 - Access grafana here - http://149.165.170.101:31433/
 - Access prometheus here - http://149.165.170.101:30743/
@@ -182,7 +182,7 @@ Exploring these features by integrating service mesh in a system helps to implem
 ## Evaluation
 
 - Get your public key added to our master node
-- ssh into master node-> ssh -i path/to/public/key 149.165.170.101
+- ssh into master node-> ssh -i path/to/public/key ubuntu@149.165.170.101
 - Application can be accessed at http://149.165.170.101:32045/
 
 ### Phase 1
