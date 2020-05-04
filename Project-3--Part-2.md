@@ -294,7 +294,6 @@ Exploring these features by integrating service mesh in a system helps to implem
      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/prometheuscpu%20usage.png)
      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/prometheusgraph.png)
 
-https://github.com/airavata-courses/Orenda/blob/istioFiles/images/prometheusgraph.png
     To find out total number of hhtp requests made to the kubenetes nodes run the below query
     - http_requests_total
      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/prometheus%20http.png)
