@@ -5,7 +5,7 @@
 - [Problem Statement Development](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#problem-statement-development)
 - [Methodology](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#methodology)
 - [Implementation](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#implementation)
-  - [Phase 1](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-1---integrating-control-plane-data-plane-and-configure-side-car-proxies-for-running-services)
+  - [Phase 1](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/#phase-1---integrating-control-plane-data-plane-and-configure-sidecar-proxies-for-running-services)
   - [Phase 2](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-2---implementing-canary-deployment-strategy-in-our-current-system)
   - [Phase 3](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-3---ingressegress-gateways-and-security)
   - [Phase 4](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-4---observability)
