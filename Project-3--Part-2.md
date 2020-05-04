@@ -252,15 +252,19 @@ Exploring these features by integrating service mesh in a system helps to implem
 - Kiali can be used to visualize the system architecture, configuration and traffic flow in very effective way
 
     - #### Kiali system graph
-
+      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/kialiServiceGraph.png)
     - #### Kiali ingress gateway
-
+      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/kialiIngress.png)
     - #### kiali service entry
-
+      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/kialiServiceEntry.png)
     - #### kiali mTLS and traffic flow
-
+      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/kialiMTLS.gif)
     - #### kiali canary and weight distribution
-
+      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/canary1.png)
+      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/canary%202.png)
+      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/canary3.png)
+      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/canary4.png)
+      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/canary5.png)
     
     
 - Access grafana at http://149.165.170.101:31433/
