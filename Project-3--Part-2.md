@@ -24,7 +24,7 @@
 # Introduction
 
 Features provided by service mesh proves to be useful in maintaining and managing the services deployed on cloud using CI/CD pipeline.
-Exploring these features by integrating service mesh in a system helps to implement and understand the needs of system in a better way and imporve its reliability and efficiency. Out of many available service mesh providers, Istio proves to be filled with many features that can be useful for a microservice based cloud architecture. Though other service mesh providers may be easier to integrate in a system, but features offered by istio seems more fascinating.
+Exploring these features by integrating service mesh in a system helps to implement and understand the needs of system in a better way and improve its reliability and efficiency. Out of many available service mesh providers, Istio proves to be filled with many features that can be useful for a microservice based cloud architecture. Though other service mesh providers may be easier to integrate in a system, but features offered by istio seems more fascinating.
 
 ## Final Problem Statement
 
@@ -33,12 +33,12 @@ Exploring these features by integrating service mesh in a system helps to implem
 
 - Our weather forecasting system showed various shortcomings and vulnerabilities. Some of the shortcomings of our system were:-
 
-  - No traffic routing management,to ensure reliability, efficientcy and to avoid requests going to poorly behaving services.
+  - No traffic routing management,to ensure reliability, efficiency and to avoid requests going to poorly behaving services.
   - No proper logging of requests or other no other metrics are available
-  - No proper security methods are implemented. Authorizarion and authencation of servies and requests us needed.
+  - No proper security methods are implemented. Authorization and authentication of services and requests us needed.
   - Current deployment strategy introduces a little downtime which should not happen in production environment.
 
-  Thus, integrating istio could be useful in our system as it solves the above mentioned problems and will help to improve the cloud deployed system, and allow us to undertand the perks of the featues offered and its implementation methods.
+  Thus, integrating istio could be useful in our system as it solves the above mentioned problems and will help to improve the cloud deployed system, and allow us to undertand the perks of the features offered and its implementation methods.
 
 ## Problem Statement Development
 
@@ -60,23 +60,23 @@ Exploring these features by integrating service mesh in a system helps to implem
 
         https://istio.io/docs/concepts/what-is-istio/
 
-- Upon understanding the Airavata MFT's cloud architecture and intensive research on service mesh, decision was made to integrate service mesh in our current weather forecasting system, to imporove our system and use our system as a way to understand the istio's offered features, their implementations and try to justify service mesh's use and understand how it can be useful for Apache Airavata's MFT.
+- Upon understanding the Airavata MFT's cloud architecture and intensive research on service mesh, decision was made to integrate service mesh in our current weather forecasting system, to improve our system and use our system as a way to understand the istio's offered features, their implementations and try to justify service mesh's use and understand how it can be useful for Apache Airavata MFT.
 
 ## Methodology
 
-- Investigting problems in our weather forecasting system included:
+- Investigating problems in our weather forecasting system included:
   - Testing our services using Jmeter predefined tests. Several, services failed for reasons that were not very clear. Integrating services with side car proxis could help manage the traffic routing in a better way with the help of istio's service mesh configuration.
-  - Deploying services using CI/CD pipeline. While automated deplopyment was implemented, it did introduce downtime in our system. Thus, better deployment startegy was to be acheived to avoid the same. Canary releases i.e. progragressive traffic shifting is one of such deployment strategy that can allow deployments of services without downtime.
-  - Making requests from unauthorized service from a different namespace in kubernetes cluster. This showed that not every requests was authorized or authenticated and potrayed the need of security. Applying mTLS encryption for requests can help solve the same.
+  - Deploying services using CI/CD pipeline. While automated deployment was implemented, it did introduce downtime in our system. Thus, better deployment strategy was to be achieved to avoid the same. Canary releases i.e. progragressive traffic shifting is one of such deployment strategy that can allow deployments of services without downtime.
+  - Making requests from unauthorized service from a different namespace in kubernetes cluster. This showed that not every requests was authorized or authenticated and portrayed the need of security. Applying mTLS encryption for requests can help solve the same.
   - No tools or services were configured to visualize the services in the cluster to understand the architecture and traffic routing.
-    Observability offered by service mesh and other tools proved to be useful for this probelm. Kiali, prometheus and grafana were some of the tools that could help acheieve the same.
+    Observability offered by service mesh and other tools proved to be useful for this problem. Kiali, prometheus and grafana were some of the tools that could help achieve the same.
 
 ## Implementation
 
 ### Phase 1 - Integrating control plane, data plane and configure side car proxies for running services.
 
 - Istio was downloaded( curl -L https://istio.io/downloadIstio | sh -) and configured in istio-system namespace of kubernetes cluster. Data plane, control plane and its required components were integrated in the cluster using [isito-init.yaml](https://raw.githubusercontent.com/airavata-courses/Orenda/istioFiles/yaml-files/istio-init.yaml) file by running **kubectl apply -f istio-init.yaml**.
-  This will configure and intialize all the istio required services in istio system, and setup up both control and data plane.
+  This will configure and initialize all the istio required services in istio system, and setup up both control and data plane.
 - Service mesh was introduced and sidecar proxies were injected by setting the auto-injection of istio in default namespace(**kubectl label namespace default istio-injection=enabled**).
 - Istio configures side car proxies in such a way that it collects metrics automatically.
 
@@ -105,8 +105,8 @@ Exploring these features by integrating service mesh in a system helps to implem
 
          echo "Done."
 
-- But, against blue-green deployment, canary releases proves to be better, as it offers progressive traffic shifting instead of direct traffic shifing, allowing to analyse the service and decide whether to make the new deployment as the stable release version of the service based on its performance.
-- Flagger is a open source progressive elivery operator for kubernetes and it was used to automate the process of gradually shifting the traffic to new deployment and to ultimately switch the traffic to that service if the deploymnet is healthy. Flagger also allows us to run analysis checks before shifting the traffic to new release.
+- But, against blue-green deployment, canary releases proves to be better, as it offers progressive traffic shifting instead of direct traffic shifting, allowing to analyse the service and decide whether to make the new deployment as the stable release version of the service based on its performance.
+- [Flagger](https://flagger.app/) is a open source progressive delivery operator for kubernetes and it was used to automate the process of gradually shifting the traffic to new deployment and to ultimately switch the traffic to that service if the deployment is healthy. Flagger also allows us to run analysis checks before shifting the traffic to new release.
 
 - Links to deployment files related for specific branches are given below:
 
@@ -122,7 +122,7 @@ Exploring these features by integrating service mesh in a system helps to implem
 - Flagger was install on kubernetes cluster on istio-system namespace by running **kubectl apply -k github.com/weaveworks/flagger//kustomize/istio**
 
 - Every service has 3 parts of deployment, one is main deployment pod where the container and a pod will be created using the image from docker hub, next is horizontal pod auto scaler to handle the auto scaling of service replicas based on the traffic, number of requests and service load. Lastly, flagger introduces a new kind of deployment i.e **Canary**. Canary deployment of a particular service will detect its corresponding horizontal pod auto scaler and container deployment, create a virtual service for that deployment pod, set up ingress gateway access if needed/specified.
-- For each deployment, [deploymentName]-primary will be created and will always hold a stable release of a service. [deploymentName]-canary will be created once a update is deteced for current deployment of any running service, and traffic will be gradually shifted from [deploymentName]-primary to [deploymentName]-canary, afetr the new release is ready and running without errors. Weigths are used to gradually shift traffic between two primary and canary versions, and once the weight has been scaled up to mentioned limit for canary and if no error was detected, weight from primary relase will scale down completely, and canary relse will be made primary, as primary always holds the stable release of a service.
+- For each deployment, [deploymentName]-primary will be created and will always hold a stable release of a service. [deploymentName]-canary will be created once a update is detected for current deployment of any running service, and traffic will be gradually shifted from [deploymentName]-primary to [deploymentName]-canary, after the new release is ready and running without errors. Weights are used to gradually shift traffic between two primary and canary versions, and once the weight has been scaled up to mentioned limit for canary and if no error was detected, weight from primary release will scale down completely, and canary release will be made primary, as primary always holds the stable release of a service.
 
 ### Phase 3 - Ingress/Egress gateways and security
 
@@ -138,8 +138,8 @@ Exploring these features by integrating service mesh in a system helps to implem
 
 - Now **echo http://$GATEWAY_URL/** will give the ip and port to access the system interface at.
 
-- Service entries were configured to setup egress gateways and to setup a gateway for services accessing exteranl services. Service Entry was setup using the [service-entry.yaml](https://raw.githubusercontent.com/airavata-courses/Orenda/istioFiles/yaml-files/service-entry.yaml) file by running **kubectl apply -f service-entry.yaml**.
-- mTLS peer authencation configuration was implemented to encrypt the requests between the services and to inf=troduce security feature in our system. This was done by enabling the mTLS encryption for entire mesh. [peer-authentication.yaml](https://raw.githubusercontent.com/airavata-courses/Orenda/istioFiles/yaml-files/service-entry.yaml) file was used for the same.
+- Service entries were configured to setup egress gateways and to setup a gateway for services accessing external services. Service Entry was setup using the [service-entry.yaml](https://raw.githubusercontent.com/airavata-courses/Orenda/istioFiles/yaml-files/service-entry.yaml) file by running **kubectl apply -f service-entry.yaml**.
+- mTLS peer authentication configuration was implemented to encrypt the requests between the services and to inf=troduce security feature in our system. This was done by enabling the mTLS encryption for entire mesh. [peer-authentication.yaml](https://raw.githubusercontent.com/airavata-courses/Orenda/istioFiles/yaml-files/service-entry.yaml) file was used for the same.
 
 ### Phase 4 - Observability
 
@@ -169,14 +169,14 @@ Exploring these features by integrating service mesh in a system helps to implem
   To access kiali, its type was changed from LoadBalancer to NodePort, and **kubectl get svc kiali -n istio-system** is used to display the port to access kiali at.
 
 - Grafana was setup to view the metrics related to services and service mesh.
-  To access grafana, its type was chanegd from LoadBalancer to NodePort, and **kubectl get svc grafana -n istio-system** is used to display the port to access grafana at.
+  To access grafana, its type was changed from LoadBalancer to NodePort, and **kubectl get svc grafana -n istio-system** is used to display the port to access grafana at.
 - Prometheus was setup to view the logs related to services and service mesh.
-  To access Prometheus, its type was chanegd from LoadBalancer to NodePort, and **kubectl get svc prometheus -n istio-system** is used to display the port to access Prometheus at.
+  To access Prometheus, its type was changed from LoadBalancer to NodePort, and **kubectl get svc prometheus -n istio-system** is used to display the port to access Prometheus at.
 
 ## Evaluation
 
 - Get your public key added to our master node
-- ssh into master node-> ssh -i path/to/publice/key 149.165.170.101
+- ssh into master node-> ssh -i path/to/public/key 149.165.170.101
 - Application can be accessed at http://149.165.170.101:32045/
 
 ### Phase 1
@@ -185,7 +185,7 @@ Exploring these features by integrating service mesh in a system helps to implem
 
         kubectl get svc -n istio-system
 
-  All the istio services will be displayed, verifying successfull installation of istio on the cluster.
+  All the istio services will be displayed, verifying successful installation of istio on the cluster.
 
 - To verify installation of sidecar proxy for a pod, perform the below operations on the master node:
 
@@ -221,8 +221,8 @@ Exploring these features by integrating service mesh in a system helps to implem
         CANARY NAME can be one of the names that you get on running  'kubectl get canary'.
     
 - It might take time for the canary to detect the new version, as it waits for the new pod to be in ready and running state before it can start shifting the traffic.
-- Once, the new version is detected, you can run 'watch **kubectl get canary**' to watch the porgress of the traffic shifiting and changes in the weight.
-- Once, completed, the above comamnd will show succeeded for the service for which new version was commited.
+- Once, the new version is detected, you can run 'watch **kubectl get canary**' to watch the porgress of the traffic shifting and changes in the weight.
+- Once, completed, the above command will show succeeded for the service for which new version was committed.
 - It will take around 5 minutes to completely shift to a new new version. You can run the  'kubectl describe canary/{CANARY NAME}' command again to get the logs.
 - Thus, successful canary deployment strategy will be verified without downtime.
 - Kiali can also be used to observe the above process. Please see phase 4 evaluation for the same.
@@ -294,13 +294,13 @@ Exploring these features by integrating service mesh in a system helps to implem
      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/prometheuscpu%20usage.png)
      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/prometheusgraph.png)
 
-    To find out total number of hhtp requests made to the kubenetes nodes run the below query
+    To find out total number of http requests made to the kubernetes nodes run the below query
     - http_requests_total
      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/prometheus%20http.png)
 
 ## Conclusions and Outcomes
 
-- Integrating isitio offered features in Apache Airavata's MFT could help improve the routing of traffic, increase reliability and efficiency, avoid backlogs of request, help improve the security features such as authenticating and authorizating services and its requests, and more thant that istio's offered feature of observability using kiali/grafana/prometheus could help to actually visualize the cloud architecture, routing of requests, health of services, logs and several other metrics.
+- Integrating istio offered features in Apache Airavata MFT could help improve the routing of traffic, increase reliability and efficiency, avoid backlogs of request, help improve the security features such as authenticating and authorizing services and its requests, and more than that istio's offered feature of observability using kiali/grafana/prometheus could help to actually visualize the cloud architecture, routing of requests, health of services, logs and several other metrics.
 
 ## Team Member Contributions
 
@@ -364,8 +364,8 @@ Exploring these features by integrating service mesh in a system helps to implem
     - [#172](https://github.com/airavata-courses/Orenda/issues/172) Research on istio and service mesh
     - [#180](https://github.com/airavata-courses/Orenda/issues/180) Research on type of deployments
     - [#181](https://github.com/airavata-courses/Orenda/issues/181) Research on security aspects with istio
-    - [#182](https://github.com/airavata-courses/Orenda/issues/182) Research on improved observability with kiali/grafan/prometheus
-    - [#206](https://github.com/airavata-courses/Orenda/issues/206)Canary Deployement
+    - [#182](https://github.com/airavata-courses/Orenda/issues/182) Research on improved observability with kiali/grafana/prometheus
+    - [#206](https://github.com/airavata-courses/Orenda/issues/206)Canary Deployment
 
     #### Development and Architecture Design
     - [#207](https://github.com/airavata-courses/Orenda/issues/207) Ingress and egress filtering
