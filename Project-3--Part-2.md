@@ -271,7 +271,7 @@ Exploring these features by integrating service mesh in a system helps to implem
     - traffic progressively switching
      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/canary1.png)
     - traffic switched and update completed successfully
-     ![](https://github.com/airavata-courses/Orenda/blob/   istioFiles/images/canary%202.png)
+     ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/canary%202.png)
      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/canary5.png)
 
 - Access grafana at http://149.165.170.101:31433/
@@ -279,8 +279,10 @@ Exploring these features by integrating service mesh in a system helps to implem
   It has various dashboards available to view from.
   You can navigate through them, from top left corner.
   For Eg.
+
   If you view Istio Workload Dashboard, it gives you information about the workload requests and operation.
   ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/grafanaWorkload.png)
+
   Istio performance dashboard gives you the information related to cPU usage.
   ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/grafanaPerformance.png)
 
