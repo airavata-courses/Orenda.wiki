@@ -1,25 +1,25 @@
 ## Table Contents
+
 - [Introduction](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#introduction)
 - [Final problem Statement](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#final-problem-statement)
 - [Problem Statement Development](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#problem-statement-development)
 - [Methodology](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#methodology)
 - [Implementation](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#implementation)
-    - [Phase 1](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-1---integrating-control-plane-data-plane-and-configure-side-car-proxies-for-running-services)
-   - [Phase 2](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-2---implementing-canary-deployment-strategy-in-our-current-system)
-   - [Phase 3](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-3---ingressegress-gateways-and-security)
-   - [Phase 4](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-4---observability)
+  - [Phase 1](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-1---integrating-control-plane-data-plane-and-configure-side-car-proxies-for-running-services)
+  - [Phase 2](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-2---implementing-canary-deployment-strategy-in-our-current-system)
+  - [Phase 3](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-3---ingressegress-gateways-and-security)
+  - [Phase 4](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-4---observability)
 - [Evaluation](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#evaluation)
-   - [Phase 1](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-1)
-   - [Phase 2](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-1)
-   - [Phase 3](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-1)
-   - [Phase 4](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-1)
+  - [Phase 1](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-1)
+  - [Phase 2](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-1)
+  - [Phase 3](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-1)
+  - [Phase 4](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-1)
 - [Conclusions and Outcomes](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#conclusions-and-outcomes)
 - [Team member contributions](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#team-member-contributions)
 
-    - [Milan Chheta](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#milan-chheta)
-    - [Disha Talreja](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#disha-talreja)
-    - [Neha Nayak](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#neha-nayak)
-
+  - [Milan Chheta](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#milan-chheta)
+  - [Disha Talreja](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#disha-talreja)
+  - [Neha Nayak](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#neha-nayak)
 
 # Introduction
 
@@ -138,7 +138,7 @@ Exploring these features by integrating service mesh in a system helps to implem
 
 - Now **echo http://$GATEWAY_URL/** will give the ip and port to access the system interface at.
 
-- Service entries were configured to setup egress gateways and to setup a gateway for services accessing exteranl services. Service Entry was setup using the [istio-gateway.yaml](https://raw.githubusercontent.com/airavata-courses/Orenda/istioFiles/yaml-files/service-entry.yaml) file by running **kubectl apply -f service-entry.yaml**.
+- Service entries were configured to setup egress gateways and to setup a gateway for services accessing exteranl services. Service Entry was setup using the [service-entry.yaml](https://raw.githubusercontent.com/airavata-courses/Orenda/istioFiles/yaml-files/service-entry.yaml) file by running **kubectl apply -f service-entry.yaml**.
 - mTLS peer authencation configuration was implemented to encrypt the requests between the services and to inf=troduce security feature in our system. This was done by enabling the mTLS encryption for entire mesh. [peer-authentication.yaml](https://raw.githubusercontent.com/airavata-courses/Orenda/istioFiles/yaml-files/service-entry.yaml) file was used for the same.
 
 ### Phase 4 - Observability
@@ -166,7 +166,7 @@ Exploring these features by integrating service mesh in a system helps to implem
          passphrase: $KIALI_PASSPHRASE
          EOF
 
-  To access kiali, its type was chanegd from LoadBalancer to NodePort, and **kubectl get svc kiali -n istio-system** is used to display the port to access kiali at.
+  To access kiali, its type was changed from LoadBalancer to NodePort, and **kubectl get svc kiali -n istio-system** is used to display the port to access kiali at.
 
 - Grafana was setup to view the metrics related to services and service mesh.
   To access grafana, its type was chanegd from LoadBalancer to NodePort, and **kubectl get svc grafana -n istio-system** is used to display the port to access grafana at.
@@ -175,14 +175,119 @@ Exploring these features by integrating service mesh in a system helps to implem
 
 ## Evaluation
 
+- Get your public key added to our master node
+- ssh into master node-> ssh -i path/to/publice/key 149.165.170.101
+- Application can be accessed at http://149.165.170.101:32045/
+
 ### Phase 1
 
+- To check installation of istio data plane and control plane services, you can run the below command in master node:
+
+        kubectl get svc -n istio-system
+
+  All the istio services will be displayed, verifying successfull installation of istio on the cluster.
+
+- To verify installation of sidecar proxy for a pod, perform the below operations on the master node:
+
+  Get deployment names by running '**kubectl get deployment**'
+
+  Get details of a particular deployment by running '**kubectl describe po -l app=[DEPLOYMENT NAME]**', where DEPLOYMENT NAME is name of any deployment with '-primary' at the end of the name.
+
+  eg. ' **kubectl describe po -l app=frontend-primary**'
+  A field with '**istio-proxy:**' will contain the proxy container details.
+
+        istio-proxy:
+            Container ID:  docker://c86fb91670916af05d67051b895b5f19b4f988d3b7e88923241e85dc7de9e6ce
+            Image:         docker.io/istio/proxyv2:1.5.2
+            Image ID:      docker-pullable://istio/proxyv2@sha256:b569b3226624b63ca007f3252162390545643433770c79a9aadb1406687d767a
+            Port:          15090/TCP
+            Host Port:     0/TCP
+
+  This will verify the side car injection for the service.
+
 ### Phase 2
+- To test the working of canary deployment, commit can be made to one of the following branches:
+
+  - [istioApi branch](https://github.com/airavata-courses/Orenda/tree/istioApi)
+  - [istioUser branch](https://github.com/airavata-courses/Orenda/tree/istioUser) 
+  - [istioAnalysis branch](https://github.com/airavata-courses/Orenda/tree/istioAnalysis)
+  - [istioModelling branch](https://github.com/airavata-courses/Orenda/tree/istioModelling) 
+  - [istioRetrieval branch](https://github.com/airavata-courses/Orenda/tree/istioRetrieval)
+  - [istioFrontend branch](https://github.com/airavata-courses/Orenda/tree/istioFrontend) 
+- On commiting to one of these branches, the CI/CD pipeline will update the new image in the cluster, after the build process is completed on [Travis Ci](https://travis-ci.org/github/airavata-courses/Orenda).
+- You can check on the master node, whether the new deployment was detected or not by running the following command:
+        
+        run 'kubectl describe canary/{CANARY NAME}'
+        CANARY NAME can be one of the names that you get on running  'kubectl get canary'.
+    
+- It might take time for the canary to detect the new version, as it waits for the new pod to be in ready and running state before it can start shifting the traffic.
+- Once, the new version is detected, you can run 'watch **kubectl get canary**' to watch the porgress of the traffic shifiting and changes in the weight.
+- Once, completed, the above comamnd will show succeeded for the service for which new version was commited.
+- It will take around 5 minutes to completely shift to a new new version. You can run the  'kubectl describe canary/{CANARY NAME}' command again to get the logs.
+- Thus, successful canary deployment strategy will be verified without downtime.
+- Kiali can also be used to observe the above process. Please see phase 4 evaluation for the same.
 
 ### Phase 3
 
+- Run the below commands on the master node to get the ip/port combination of ingress gateway that is used to acces the application.
+
+        export INGRESS_PORT=\$(kubectl -n istio-system get service istio-ingressgateway -o jsonpath='{.spec.ports[?(@.name=="http2")].nodePort}')
+
+        export SECURE_INGRESS_PORT=$(kubectl -n istio-system get service istio-ingressgateway -o jsonpath='{.spec.ports[?(@.name=="https")].nodePort}')
+
+        export INGRESS_HOST=149.165.170.101
+
+        export GATEWAY_URL=$INGRESS_HOST:$INGRESS_PORT
+
+  '**echo http://$GATEWAY_URL/**'  will give the ingress gateway ip/port combination.
+  '**kubectl get gateway**' will give you the running gateway service.
+  '**kubectl get ServiceEntry**' will give you the running Service Entry.
+  This, will verifies that system is accessed via ingress gateway and outside services are accessed via service entry.
+- Kiali can also be used to verify the ingress gateway, service entry and mTLS encryption between services. Check Phase 4 for the same.
+  
+
 ### Phase 4
 
+- Access kiali at http://149.165.170.101:32537/ (username/password: **admin**)
+- Kiali can be used to visualize the system architecture, configuration and traffic flow in very effective way
+
+    - #### Kiali system graph
+
+    - #### Kiali ingress gateway
+
+    - #### kiali service entry
+
+    - #### kiali mTLS and traffic flow
+
+    - #### kiali canary and weight distribution
+
+    
+    
+- Access grafana at http://149.165.170.101:31433/
+    
+    Grafana can be used to  help view the different metrics graphically.
+    It has various dashboards available to view from.
+    You can navigate through them, from top left corner.
+    
+    For Eg. If you view Istio Workload Dashboard, it gives you information about the workload requests and operation.
+    
+    Istio performance dashboard gives you the infromation related to cPU usage.
+
+
+- Access prometheus at http://149.165.170.101:30743/
+
+    Prometheus has a lot of queies  that can help you view the logs and metrics.
+    When you click on the text box it automatically suggests all the queries that are available.
+    After selecting a particular query, execute the query to load up the logs.
+    Two options are available to view, the graph version and the console version
+
+    Eg. Queries-
+    
+    To Find out the CPU usage for every pod run the below query
+    - rate(container_cpu_user_seconds_total{pod_name!="",namespace="default"}[10m])
+
+    To find out total number of hhtp requests made to the kubenetes nodes run the below query
+    - http_requests_total
 
 ## Conclusions and Outcomes
 
@@ -192,58 +297,57 @@ Exploring these features by integrating service mesh in a system helps to implem
 
 - ### Milan Chheta
 
+  #### Research
+
+  - [#172](https://github.com/airavata-courses/Orenda/issues/172) Research on istio and service mesh
+  - [#180](https://github.com/airavata-courses/Orenda/issues/180) Research on type of deployments
+  - [#181](https://github.com/airavata-courses/Orenda/issues/181) Research on security aspects with istio
+  - [#182](https://github.com/airavata-courses/Orenda/issues/182) Research on improved observability with kiali/grafan/prometheus
+
+  #### Development and Architecture design
+
+  - [#174](https://github.com/airavata-courses/Orenda/issues/174) Created gateway yaml file for istio
+  - [#176](https://github.com/airavata-courses/Orenda/issues/176) Updating kubernetes yaml files for istio functioning
+  - [#177](https://github.com/airavata-courses/Orenda/issues/177) Integrating istio on production deployment
+  - [#178](https://github.com/airavata-courses/Orenda/issues/178) Setup Kiali for istio service mesh
+  - [#179](https://github.com/airavata-courses/Orenda/issues/179) Setup Grafana and Prometheus For istio Service mesh
+  - [#184](https://github.com/airavata-courses/Orenda/issues/184) Integrate flagger with istio for automating canary deployments
+  - [#186](https://github.com/airavata-courses/Orenda/issues/186) [#187](https://github.com/airavata-courses/Orenda/issues/187) Setup Canary yaml files for frontend service
+  - [#188](https://github.com/airavata-courses/Orenda/issues/188) [#189](https://github.com/airavata-courses/Orenda/issues/189) Setup Canary yaml files for session management service
+  - [#190](https://github.com/airavata-courses/Orenda/issues/190) [#191](https://github.com/airavata-courses/Orenda/issues/191) Setup Canary yaml files for user managem,ent service
+  - [#192](https://github.com/airavata-courses/Orenda/issues/192) [#193](https://github.com/airavata-courses/Orenda/issues/193) Setup Canary yaml files for api gateway service
+  - [#194](https://github.com/airavata-courses/Orenda/issues/194) [#195](https://github.com/airavata-courses/Orenda/issues/195) Setup Canary yaml files for data modelling service
+  - [#196](https://github.com/airavata-courses/Orenda/issues/196) [#197](https://github.com/airavata-courses/Orenda/issues/197) Setup Canary yaml files for data analysis service
+  - [#198](https://github.com/airavata-courses/Orenda/issues/198) [#199](https://github.com/airavata-courses/Orenda/issues/199) Setup Canary yaml files for data retrieval service
+  - [#200](https://github.com/airavata-courses/Orenda/issues/200) Changed travis.yaml to Update the CI/CD pipeline
+  - [#214](https://github.com/airavata-courses/Orenda/issues/214) Created shell scripts and istio Yaml files
+
+  #### Testing
+
+  - [#173](https://github.com/airavata-courses/Orenda/issues/173) Tested istio integration
+  - [#175](https://github.com/airavata-courses/Orenda/issues/175) Tested Kafka with istio integration
+  - [#185](https://github.com/airavata-courses/Orenda/issues/185) Tested canary automated deployments
+  - [#183](https://github.com/airavata-courses/Orenda/issues/183) Test canary deployment on VM
+
+  #### Documentation
+
+  - [#213](https://github.com/airavata-courses/Orenda/issues/213) Wiki Page entry for project 3 part 2
+
+* ### Disha Talreja
     #### Research
     - [#172](https://github.com/airavata-courses/Orenda/issues/172) Research on istio and service mesh
-    - [#180](https://github.com/airavata-courses/Orenda/issues/180) Research on type of deployments
-    - [#181](https://github.com/airavata-courses/Orenda/issues/181) Research on security aspects with istio
-    - [#182](https://github.com/airavata-courses/Orenda/issues/182) Research on improved observability with kiali/grafan/prometheus
+    - [#201](https://github.com/airavata-courses/Orenda/issues/201) Kafka on Istio
 
-    #### Development and Architecture design
-    - [#174](https://github.com/airavata-courses/Orenda/issues/174) Created gateway yaml file for istio
-    - [#176](https://github.com/airavata-courses/Orenda/issues/176) Updating kubernetes yaml files for istio functioning
-    - [#177](https://github.com/airavata-courses/Orenda/issues/177) Integrating istio on production deployment
-    - [#178](https://github.com/airavata-courses/Orenda/issues/178) Setup Kiali for istio service mesh
-    - [#179](https://github.com/airavata-courses/Orenda/issues/179) Setup Grafana and Prometheus For istio Service mesh
-    - [#184](https://github.com/airavata-courses/Orenda/issues/184) Integrate flagger with istio for automating canary deployments
-    - [#186](https://github.com/airavata-courses/Orenda/issues/186) [#187](https://github.com/airavata-courses/Orenda/issues/187) Setup Canary yaml files for frontend service
-    - [#188](https://github.com/airavata-courses/Orenda/issues/188) [#189](https://github.com/airavata-courses/Orenda/issues/189) Setup Canary yaml files for session management service
-    - [#190](https://github.com/airavata-courses/Orenda/issues/190) [#191](https://github.com/airavata-courses/Orenda/issues/191) Setup Canary yaml files for user managem,ent service
-    - [#192](https://github.com/airavata-courses/Orenda/issues/192) [#193](https://github.com/airavata-courses/Orenda/issues/193) Setup Canary yaml files for api gateway service
-    - [#194](https://github.com/airavata-courses/Orenda/issues/194) [#195](https://github.com/airavata-courses/Orenda/issues/195) Setup Canary yaml files for data modelling service
-    - [#196](https://github.com/airavata-courses/Orenda/issues/196) [#197](https://github.com/airavata-courses/Orenda/issues/197) Setup Canary yaml files for data analysis service
-    - [#198](https://github.com/airavata-courses/Orenda/issues/198) [#199](https://github.com/airavata-courses/Orenda/issues/199) Setup Canary yaml files for data retrieval service
-    - [#200](https://github.com/airavata-courses/Orenda/issues/200) Changed travis.yaml to Update the CI/CD pipeline 
-    - [#214](https://github.com/airavata-courses/Orenda/issues/214) Created shell scripts and istio Yaml files 
-  
-    
-    
+    #### Development and Architecture Design
+    - [#202](https://github.com/airavata-courses/Orenda/issues/202) Istio Authentication
+    - [#203](https://github.com/airavata-courses/Orenda/issues/203) Authentication policies in Deployment files
+    - [#204](https://github.com/airavata-courses/Orenda/issues/204) Setup for authentication and mutual TLS
+    - [#205](https://github.com/airavata-courses/Orenda/issues/205) Update yaml files
+    - [#212](https://github.com/airavata-courses/Orenda/issues/212) Policy precedence in authentication
+
     #### Testing
-    - [#173](https://github.com/airavata-courses/Orenda/issues/173) Tested istio integration
-    - [#175](https://github.com/airavata-courses/Orenda/issues/175) Tested Kafka with istio integration
-    - [#185](https://github.com/airavata-courses/Orenda/issues/185) Tested canary automated deployments
-    - [#183](https://github.com/airavata-courses/Orenda/issues/183) Test canary deployment on VM
-    #### Documentation
-    - [#213](https://github.com/airavata-courses/Orenda/issues/213) Wiki Page entry for project 3 part 2
-
-
-- ### Disha Talreja
-
-   #### Research
-   - [#172](https://github.com/airavata-courses/Orenda/issues/172) Research on istio and service mesh
-   - [#201](https://github.com/airavata-courses/Orenda/issues/201) Kafka on Istio
-   
-   #### Development and Architecture Design
-   - [#202](https://github.com/airavata-courses/Orenda/issues/202) Istio Authentication
-   - [#203](https://github.com/airavata-courses/Orenda/issues/203) Authentication policies in Deployment files
-   - [#204](https://github.com/airavata-courses/Orenda/issues/204) Setup for authentication and mutual TLS
-   - [#205](https://github.com/airavata-courses/Orenda/issues/205) Update yaml files
-   - [#212](https://github.com/airavata-courses/Orenda/issues/212) Policy precedence in authentication
-
-   #### Testing
-   - [#202](https://github.com/airavata-courses/Orenda/issues/202) Istio Authentication
-   - [#215](https://github.com/airavata-courses/Orenda/issues/215) Authentication part 1 cleaning
-
+    - [#202](https://github.com/airavata-courses/Orenda/issues/202) Istio Authentication
+    - [#215](https://github.com/airavata-courses/Orenda/issues/215) Authentication part 1 cleaning
 
 
 - ### Neha Nayak
-
