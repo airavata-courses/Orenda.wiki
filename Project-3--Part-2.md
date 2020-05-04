@@ -38,7 +38,7 @@ Exploring these features by integrating service mesh in a system helps to implem
   - No proper security methods are implemented. Authorization and authentication of services and requests us needed.
   - Current deployment strategy introduces a little downtime which should not happen in production environment.
 
-  Thus, integrating istio could be useful in our system as it solves the above mentioned problems and will help to improve the cloud deployed system, and allow us to undertand the perks of the features offered and its implementation methods.
+  Thus, integrating istio could be useful in our system as it solves the above mentioned problems and will help to improve the cloud deployed system, and allow us to understand the perks of the features offered and its implementation methods.
 
 ## Problem Statement Development
 
@@ -73,7 +73,7 @@ Exploring these features by integrating service mesh in a system helps to implem
 
 ## Implementation
 
-### Phase 1 - Integrating control plane, data plane and configure side car proxies for running services.
+### Phase 1 - Integrating control plane, data plane and configure sidecar proxies for running services.
 
 - Istio was downloaded( curl -L https://istio.io/downloadIstio | sh -) and configured in istio-system namespace of kubernetes cluster. Data plane, control plane and its required components were integrated in the cluster using [isito-init.yaml](https://raw.githubusercontent.com/airavata-courses/Orenda/istioFiles/yaml-files/istio-init.yaml) file by running **kubectl apply -f istio-init.yaml**.
   This will configure and initialize all the istio required services in istio system, and setup up both control and data plane.
@@ -309,7 +309,12 @@ Exploring these features by integrating service mesh in a system helps to implem
 
 ## Conclusions and Outcomes
 
-- Integrating istio offered features in Apache Airavata MFT could help improve the routing of traffic, increase reliability and efficiency, avoid backlogs of request, help improve the security features such as authenticating and authorizing services and its requests, and more than that istio's offered feature of observability using kiali/grafana/prometheus could help to actually visualize the cloud architecture, routing of requests, health of services, logs and several other metrics.
+
+- Implementing istio's service mesh, successfully allowed us to manage the traffic and implement several security rules.
+- Observability of the system helps to visualize the system in a more effective way.
+- Canary deployment seems to be more usefuls as it allows updating service to a new version without any down time.
+- Flagger app proves to be a useful open source tool to be used to automate the canary deployments, and it can also be prove useful to integrate the same in Apache Airavata MFT.
+- From the results observed from implementing istio's service mesh, we can say that, integrating istio offered features in Apache Airavata MFT could help improve the routing of traffic, increase reliability and efficiency, avoid backlogs of request, help improve the security features such as authenticating and authorizing services and its requests, and more than that istio's offered feature of observability using kiali/grafana/prometheus could help to actually visualize the cloud architecture, routing of requests, health of services, logs and several other metrics.
 
 ## Team Member Contributions
 
@@ -320,7 +325,7 @@ Exploring these features by integrating service mesh in a system helps to implem
   - [#172](https://github.com/airavata-courses/Orenda/issues/172) Research on istio and service mesh
   - [#180](https://github.com/airavata-courses/Orenda/issues/180) Research on type of deployments
   - [#181](https://github.com/airavata-courses/Orenda/issues/181) Research on security aspects with istio
-  - [#182](https://github.com/airavata-courses/Orenda/issues/182) Research on improved observability with kiali/grafan/prometheus
+  - [#182](https://github.com/airavata-courses/Orenda/issues/182) Research on improved observability with kiali/grafana/prometheus
 
   #### Development and Architecture design
 
