@@ -351,3 +351,19 @@ Exploring these features by integrating service mesh in a system helps to implem
 
 
 - ### Neha Nayak
+    #### Research
+    - [#172](https://github.com/airavata-courses/Orenda/issues/172) Research on istio and service mesh
+    - [#180](https://github.com/airavata-courses/Orenda/issues/180) Research on type of deployments
+    - [#181](https://github.com/airavata-courses/Orenda/issues/181) Research on security aspects with istio
+    - [#182](https://github.com/airavata-courses/Orenda/issues/182) Research on improved observability with kiali/grafan/prometheus
+    - [#206](https://github.com/airavata-courses/Orenda/issues/206)Canary Deployement
+
+    #### Development and Architecture Design
+    - [#207](https://github.com/airavata-courses/Orenda/issues/207) Ingress and egress filtering
+    - [#208](https://github.com/airavata-courses/Orenda/issues/208) mTLS authentication
+    - [#209](https://github.com/airavata-courses/Orenda/issues/209) Kubernetes network policies
+    - [#210](https://github.com/airavata-courses/Orenda/issues/210) Configuring istio egress gateway
+    - [#211](https://github.com/airavata-courses/Orenda/issues/211) Updated yaml file
+
+    #### Testing
+    - [#208](https://github.com/airavata-courses/Orenda/issues/208) mTLS authentication
