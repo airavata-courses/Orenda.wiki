@@ -229,8 +229,8 @@ Exploring these features by integrating service mesh in a system helps to implem
 - ### Disha Talreja
 
    #### Research
-   - [#172](https://github.com/airavata-courses/Orenda/issues/172)Research on istio and service mesh
-   - [#201](https://github.com/airavata-courses/Orenda/issues/201)Kafka on Istio
+   - [#172](https://github.com/airavata-courses/Orenda/issues/172) Research on istio and service mesh
+   - [#201](https://github.com/airavata-courses/Orenda/issues/201) Kafka on Istio
    
    #### Development and Architecture Design
    - [#202](https://github.com/airavata-courses/Orenda/issues/202) Istio Authentication
