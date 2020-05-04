@@ -8,6 +8,10 @@
    - [Phase 3](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#phase-3---ingressegress-gateways-and-security)
    - [Phase 4](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#phase-4---observability)
 - [Evaluation](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#evaluation)
+   - [Phase 1](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#phase-1)
+   - [Phase 2](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#phase-1)
+   - [Phase 3](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#phase-1)
+   - [Phase 4](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#phase-1)
 - [Conclusions and Outcomes](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#conclusions-and-outcomes)
 - [Team member contributions](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#team-member-contributions)
 
@@ -169,6 +173,15 @@ Exploring these features by integrating service mesh in a system helps to implem
   To access Prometheus, its type was chanegd from LoadBalancer to NodePort, and **kubectl get svc prometheus -n istio-system** is used to display the port to access Prometheus at.
 
 ## Evaluation
+
+### Phase 1
+
+### Phase 2
+
+### Phase 3
+
+### Phase 4
+
 
 ## Conclusions and Outcomes
 
