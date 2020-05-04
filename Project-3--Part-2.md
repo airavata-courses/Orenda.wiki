@@ -229,19 +229,19 @@ Exploring these features by integrating service mesh in a system helps to implem
 - ### Disha Talreja
 
    #### Research
-   - [#172](https://github.com/airavata-courses/Orenda/issues/172)
-   - [#201](https://github.com/airavata-courses/Orenda/issues/201)
+   - [#172](https://github.com/airavata-courses/Orenda/issues/172)Research on istio and service mesh
+   - [#201](https://github.com/airavata-courses/Orenda/issues/201)Kafka on Istio
    
    #### Development and Architecture Design
-   - [#202](https://github.com/airavata-courses/Orenda/issues/202)
-   - [#203](https://github.com/airavata-courses/Orenda/issues/203)
-   - [#204](https://github.com/airavata-courses/Orenda/issues/204)
-   - [#205](https://github.com/airavata-courses/Orenda/issues/205)
-   - [#212](https://github.com/airavata-courses/Orenda/issues/212)
+   - [#202](https://github.com/airavata-courses/Orenda/issues/202) Istio Authentication
+   - [#203](https://github.com/airavata-courses/Orenda/issues/203) Authentication policies in Deployment files
+   - [#204](https://github.com/airavata-courses/Orenda/issues/204) Setup for authentication and mutual TLS
+   - [#205](https://github.com/airavata-courses/Orenda/issues/205) Update yaml files
+   - [#212](https://github.com/airavata-courses/Orenda/issues/212) Policy precedence in authentication
 
    #### Testing
-   - [#202](https://github.com/airavata-courses/Orenda/issues/202)
-   - [#215](https://github.com/airavata-courses/Orenda/issues/215)
+   - [#202](https://github.com/airavata-courses/Orenda/issues/202) Istio Authentication
+   - [#215](https://github.com/airavata-courses/Orenda/issues/215) Authentication part 1 cleaning
 
 
 
