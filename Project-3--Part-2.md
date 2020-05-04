@@ -1,4 +1,4 @@
-# Table Contents
+## Table Contents
 - [Project 3 Part 2](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#project-3-part-2)
 - [Final problem Statement](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#final-problem-statement)
 - [Problem Statement Development](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#problem-statement-development)
