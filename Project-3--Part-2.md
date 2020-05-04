@@ -1,3 +1,21 @@
+# Table Contents
+- [Final problem Statement](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#final-problem-statement)
+- [Problem Statement DEvelopment](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#problem-statement-development)
+- [Methodology](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#methodology)
+- [Implementation](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#implementation)
+    - [Phase 1](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#phase-1---integrating-control-plane-data-plane-and-configure-side-car-proxies-for-running-services)
+   - [Phase 2](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#phase-2---implementing-canary-deployment-strategy-in-our-current-system)
+   - [Phase 3](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#phase-3---ingressegress-gateways-and-security)
+   - [Phase 4](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#phase-4---observability)
+- [Evaluation](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#evaluation)
+- [Conclusions and Outcomes](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#conclusions-and-outcomes)
+- [Team member contributions](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#team-member-contributions)
+
+    - [Milan Chheta](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#milan-chheta)
+    - [Disha Talreja](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#disha-talreja)
+    - [Neha Nayak](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#neha-nayak)
+
+
 # Project 3 Part 2
 
 Features provided by service mesh proves to be useful in maintaining and managing the services deployed on cloud using CI/CD pipeline.
