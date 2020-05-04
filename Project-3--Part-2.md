@@ -11,9 +11,9 @@
   - [Phase 4](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-4---observability)
 - [Evaluation](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#evaluation)
   - [Phase 1](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-1)
-  - [Phase 2](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-1)
-  - [Phase 3](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-1)
-  - [Phase 4](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-1)
+  - [Phase 2](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-2)
+  - [Phase 3](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-3)
+  - [Phase 4](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#phase-4)
 - [Conclusions and Outcomes](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#conclusions-and-outcomes)
 - [Team member contributions](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#team-member-contributions)
 
