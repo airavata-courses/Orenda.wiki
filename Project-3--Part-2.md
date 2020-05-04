@@ -1,6 +1,6 @@
 # Table Contents
 - [Final problem Statement](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#final-problem-statement)
-- [Problem Statement DEvelopment](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#problem-statement-development)
+- [Problem Statement Development](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#problem-statement-development)
 - [Methodology](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#methodology)
 - [Implementation](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#implementation)
     - [Phase 1](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2/_edit#phase-1---integrating-control-plane-data-plane-and-configure-side-car-proxies-for-running-services)
