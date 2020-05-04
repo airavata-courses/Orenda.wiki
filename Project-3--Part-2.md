@@ -228,6 +228,22 @@ Exploring these features by integrating service mesh in a system helps to implem
 
 - ### Disha Talreja
 
+   #### Research
+   - [#172](https://github.com/airavata-courses/Orenda/issues/172)
+   - [#201](https://github.com/airavata-courses/Orenda/issues/201)
+   
+   #### Development and Architecture Design
+   - [#202](https://github.com/airavata-courses/Orenda/issues/202)
+   - [#203](https://github.com/airavata-courses/Orenda/issues/203)
+   - [#204](https://github.com/airavata-courses/Orenda/issues/204)
+   - [#205](https://github.com/airavata-courses/Orenda/issues/205)
+   - [#212](https://github.com/airavata-courses/Orenda/issues/212)
+
+   #### Testing
+   - [#202](https://github.com/airavata-courses/Orenda/issues/202)
+   - [#215](https://github.com/airavata-courses/Orenda/issues/215)
+
+
 
 - ### Neha Nayak
 
