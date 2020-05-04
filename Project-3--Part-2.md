@@ -273,9 +273,11 @@ Exploring these features by integrating service mesh in a system helps to implem
     It has various dashboards available to view from.
     You can navigate through them, from top left corner.
     
-    For Eg. If you view Istio Workload Dashboard, it gives you information about the workload requests and operation.
-    
-    Istio performance dashboard gives you the infromation related to cPU usage.
+    For Eg. 
+     If you view Istio Workload Dashboard, it gives you information about the workload requests and operation.
+     ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/grafanaWorkload.png)
+     Istio performance dashboard gives you the information related to cPU usage.
+     ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/grafanaPerformance.png)
 
 
 - Access prometheus at http://149.165.170.101:30743/
@@ -289,9 +291,13 @@ Exploring these features by integrating service mesh in a system helps to implem
     
     To Find out the CPU usage for every pod run the below query
     - rate(container_cpu_user_seconds_total{pod_name!="",namespace="default"}[10m])
+     ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/prometheuscpu%20usage.png)
+     ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/prometheusgraph.png)
 
+https://github.com/airavata-courses/Orenda/blob/istioFiles/images/prometheusgraph.png
     To find out total number of hhtp requests made to the kubenetes nodes run the below query
     - http_requests_total
+     ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/prometheus%20http.png)
 
 ## Conclusions and Outcomes
 
