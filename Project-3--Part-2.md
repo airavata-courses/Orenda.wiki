@@ -272,6 +272,7 @@ Exploring these features by integrating service mesh in a system helps to implem
      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/canary1.png)
     - traffic switched and update completed successfully
      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/canary%202.png)
+    - kiali graph when canary release is detected and traffic is being shifted using weights
      ![](https://github.com/airavata-courses/Orenda/blob/istioFiles/images/canary5.png)
 
 - Access grafana at http://149.165.170.101:31433/
