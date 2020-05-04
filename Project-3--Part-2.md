@@ -1,5 +1,5 @@
 ## Table Contents
-- [Project 3 Part 2](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#project-3-part-2)
+- [Introduction](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#introduction)
 - [Final problem Statement](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#final-problem-statement)
 - [Problem Statement Development](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#problem-statement-development)
 - [Methodology](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#methodology)
@@ -21,7 +21,7 @@
     - [Neha Nayak](https://github.com/airavata-courses/Orenda/wiki/Project-3--Part-2#neha-nayak)
 
 
-# Project 3 Part 2
+# Introduction
 
 Features provided by service mesh proves to be useful in maintaining and managing the services deployed on cloud using CI/CD pipeline.
 Exploring these features by integrating service mesh in a system helps to implement and understand the needs of system in a better way and imporve its reliability and efficiency. Out of many available service mesh providers, Istio proves to be filled with many features that can be useful for a microservice based cloud architecture. Though other service mesh providers may be easier to integrate in a system, but features offered by istio seems more fascinating.
